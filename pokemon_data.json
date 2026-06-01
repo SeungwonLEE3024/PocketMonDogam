@@ -1,0 +1,4227 @@
+[
+  {
+    "id": 1,
+    "nameKo": "이상해씨",
+    "nameEn": "bulbasaur",
+    "types": [
+      {
+        "nameEn": "grass",
+        "nameKo": "풀"
+      },
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 45,
+      "attack": 49,
+      "defense": 49,
+      "spAttack": 65,
+      "spDefense": 65,
+      "speed": 45
+    },
+    "description": "태어나서 얼마 동안 등의 씨앗에 담긴 영양을 섭취하며 자란다.",
+    "genus": "씨앗포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/1.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      2
+    ]
+  },
+  {
+    "id": 2,
+    "nameKo": "이상해풀",
+    "nameEn": "ivysaur",
+    "types": [
+      {
+        "nameEn": "grass",
+        "nameKo": "풀"
+      },
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 60,
+      "attack": 62,
+      "defense": 63,
+      "spAttack": 80,
+      "spDefense": 80,
+      "speed": 60
+    },
+    "description": "햇빛을 받을수록 몸에 힘이 솟아나 등의 꽃봉오리가 자라난다.",
+    "genus": "씨앗포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/2.ogg",
+    "evolvesFrom": 1,
+    "evolvesTo": [
+      3
+    ]
+  },
+  {
+    "id": 3,
+    "nameKo": "이상해꽃",
+    "nameEn": "venusaur",
+    "types": [
+      {
+        "nameEn": "grass",
+        "nameKo": "풀"
+      },
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 80,
+      "attack": 82,
+      "defense": 83,
+      "spAttack": 100,
+      "spDefense": 100,
+      "speed": 80
+    },
+    "description": "꽃에서 황홀한 향기가 퍼져 나와 싸우는 자의 기분을 달래준다.",
+    "genus": "씨앗포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/3.ogg",
+    "evolvesFrom": 2,
+    "evolvesTo": []
+  },
+  {
+    "id": 4,
+    "nameKo": "파이리",
+    "nameEn": "charmander",
+    "types": [
+      {
+        "nameEn": "fire",
+        "nameKo": "불꽃"
+      }
+    ],
+    "stats": {
+      "hp": 39,
+      "attack": 52,
+      "defense": 43,
+      "spAttack": 60,
+      "spDefense": 50,
+      "speed": 65
+    },
+    "description": "태어날 때부터 꼬리에 불꽃이 타오르고 있다. 불꽃이 꺼지면 생명도 다하고 만다.",
+    "genus": "도롱뇽포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/4.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      5
+    ]
+  },
+  {
+    "id": 5,
+    "nameKo": "리자드",
+    "nameEn": "charmeleon",
+    "types": [
+      {
+        "nameEn": "fire",
+        "nameKo": "불꽃"
+      }
+    ],
+    "stats": {
+      "hp": 58,
+      "attack": 64,
+      "defense": 58,
+      "spAttack": 80,
+      "spDefense": 65,
+      "speed": 80
+    },
+    "description": "싸움으로 기분이 고조되면 작열하는 불꽃을 뿜으며 주변을 태워버린다.",
+    "genus": "화염포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/5.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/5.ogg",
+    "evolvesFrom": 4,
+    "evolvesTo": [
+      6
+    ]
+  },
+  {
+    "id": 6,
+    "nameKo": "리자몽",
+    "nameEn": "charizard",
+    "types": [
+      {
+        "nameEn": "fire",
+        "nameKo": "불꽃"
+      },
+      {
+        "nameEn": "flying",
+        "nameKo": "비행"
+      }
+    ],
+    "stats": {
+      "hp": 78,
+      "attack": 84,
+      "defense": 78,
+      "spAttack": 109,
+      "spDefense": 85,
+      "speed": 100
+    },
+    "description": "지상 1400m까지 날개를 사용해 날 수 있다. 고열의 불꽃을 내뿜는다.",
+    "genus": "화염포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/6.ogg",
+    "evolvesFrom": 5,
+    "evolvesTo": []
+  },
+  {
+    "id": 7,
+    "nameKo": "꼬부기",
+    "nameEn": "squirtle",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      }
+    ],
+    "stats": {
+      "hp": 44,
+      "attack": 48,
+      "defense": 65,
+      "spAttack": 50,
+      "spDefense": 64,
+      "speed": 43
+    },
+    "description": "위험해지면 등껍질에 손발을 감추고 몸을 지키면서 입에서 물을 내뿜는다.",
+    "genus": "꼬마거북포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/7.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      8
+    ]
+  },
+  {
+    "id": 8,
+    "nameKo": "어니부기",
+    "nameEn": "wartortle",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      }
+    ],
+    "stats": {
+      "hp": 59,
+      "attack": 63,
+      "defense": 80,
+      "spAttack": 65,
+      "spDefense": 80,
+      "speed": 58
+    },
+    "description": "탐스러운 귀와 꼬리를 능숙하게 다뤄서 수중에서의 밸런스를 유지한다.",
+    "genus": "거북포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/8.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/8.ogg",
+    "evolvesFrom": 7,
+    "evolvesTo": [
+      9
+    ]
+  },
+  {
+    "id": 9,
+    "nameKo": "거북왕",
+    "nameEn": "blastoise",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      }
+    ],
+    "stats": {
+      "hp": 79,
+      "attack": 83,
+      "defense": 100,
+      "spAttack": 85,
+      "spDefense": 105,
+      "speed": 78
+    },
+    "description": "등껍질의 로켓포에서 뿜어져 나오는 제트 수류는 두꺼운 철판도 뚫는다.",
+    "genus": "껍질포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/9.ogg",
+    "evolvesFrom": 8,
+    "evolvesTo": []
+  },
+  {
+    "id": 10,
+    "nameKo": "캐터피",
+    "nameEn": "caterpie",
+    "types": [
+      {
+        "nameEn": "bug",
+        "nameKo": "벌레"
+      }
+    ],
+    "stats": {
+      "hp": 45,
+      "attack": 30,
+      "defense": 35,
+      "spAttack": 20,
+      "spDefense": 20,
+      "speed": 45
+    },
+    "description": "다리는 짧지만 빨판으로 되어 있어 비탈길이나 벽에서도 지치지 않고 나아간다.",
+    "genus": "애벌레포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/10.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      11
+    ]
+  },
+  {
+    "id": 11,
+    "nameKo": "단데기",
+    "nameEn": "metapod",
+    "types": [
+      {
+        "nameEn": "bug",
+        "nameKo": "벌레"
+      }
+    ],
+    "stats": {
+      "hp": 50,
+      "attack": 20,
+      "defense": 55,
+      "spAttack": 25,
+      "spDefense": 25,
+      "speed": 30
+    },
+    "description": "단단한 껍질로 둘러싸여 있지만 안은 부드럽기 때문에 강한 공격에는 버티지 못한다.",
+    "genus": "번데기포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/11.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/11.ogg",
+    "evolvesFrom": 10,
+    "evolvesTo": [
+      12
+    ]
+  },
+  {
+    "id": 12,
+    "nameKo": "버터플",
+    "nameEn": "butterfree",
+    "types": [
+      {
+        "nameEn": "bug",
+        "nameKo": "벌레"
+      },
+      {
+        "nameEn": "flying",
+        "nameKo": "비행"
+      }
+    ],
+    "stats": {
+      "hp": 60,
+      "attack": 45,
+      "defense": 50,
+      "spAttack": 90,
+      "spDefense": 80,
+      "speed": 70
+    },
+    "description": "매일 꿀을 모으러 다닌다. 다리의 솜털에 꿀을 발라 둥지로 가지고 가는 습성이 있다.",
+    "genus": "나비포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/12.ogg",
+    "evolvesFrom": 11,
+    "evolvesTo": []
+  },
+  {
+    "id": 13,
+    "nameKo": "뿔충이",
+    "nameEn": "weedle",
+    "types": [
+      {
+        "nameEn": "bug",
+        "nameKo": "벌레"
+      },
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 40,
+      "attack": 35,
+      "defense": 30,
+      "spAttack": 20,
+      "spDefense": 20,
+      "speed": 50
+    },
+    "description": "머리에 날카로운 침을 지니고 있다. 우거진 숲이나 풀밭에 숨어 끊임없이 풀잎을 먹고 있다.",
+    "genus": "송충이포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/13.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/13.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      14
+    ]
+  },
+  {
+    "id": 14,
+    "nameKo": "딱충이",
+    "nameEn": "kakuna",
+    "types": [
+      {
+        "nameEn": "bug",
+        "nameKo": "벌레"
+      },
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 45,
+      "attack": 25,
+      "defense": 50,
+      "spAttack": 25,
+      "spDefense": 25,
+      "speed": 35
+    },
+    "description": "스스로는 거의 움직일 수 없지만 위험해지면 침을 세워서 독을 뿜을 때도 있는 듯하다.",
+    "genus": "번데기포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/14.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/14.ogg",
+    "evolvesFrom": 13,
+    "evolvesTo": [
+      15
+    ]
+  },
+  {
+    "id": 15,
+    "nameKo": "독침붕",
+    "nameEn": "beedrill",
+    "types": [
+      {
+        "nameEn": "bug",
+        "nameKo": "벌레"
+      },
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 40,
+      "spAttack": 45,
+      "spDefense": 80,
+      "speed": 75
+    },
+    "description": "양손과 엉덩이에 있는 3개의 독침으로 상대를 찌르고 찌르고 또 찌르며 공격한다.",
+    "genus": "독벌포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/15.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/15.ogg",
+    "evolvesFrom": 14,
+    "evolvesTo": []
+  },
+  {
+    "id": 16,
+    "nameKo": "구구",
+    "nameEn": "pidgey",
+    "types": [
+      {
+        "nameEn": "normal",
+        "nameKo": "노말"
+      },
+      {
+        "nameEn": "flying",
+        "nameKo": "비행"
+      }
+    ],
+    "stats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 40,
+      "spAttack": 35,
+      "spDefense": 35,
+      "speed": 56
+    },
+    "description": "얌전한 성격이라 습격당해도 반격하지 않고 모래를 뿌려서 몸을 지키는 경우가 많다.",
+    "genus": "아기새포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/16.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/16.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      17
+    ]
+  },
+  {
+    "id": 17,
+    "nameKo": "피죤",
+    "nameEn": "pidgeotto",
+    "types": [
+      {
+        "nameEn": "normal",
+        "nameKo": "노말"
+      },
+      {
+        "nameEn": "flying",
+        "nameKo": "비행"
+      }
+    ],
+    "stats": {
+      "hp": 63,
+      "attack": 60,
+      "defense": 55,
+      "spAttack": 50,
+      "spDefense": 50,
+      "speed": 71
+    },
+    "description": "어마어마한 체력의 소유자로 넓은 영역을 날아다니며 먼 곳까지 먹이를 찾으러 간다.",
+    "genus": "새포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/17.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/17.ogg",
+    "evolvesFrom": 16,
+    "evolvesTo": [
+      18
+    ]
+  },
+  {
+    "id": 18,
+    "nameKo": "피죤투",
+    "nameEn": "pidgeot",
+    "types": [
+      {
+        "nameEn": "normal",
+        "nameKo": "노말"
+      },
+      {
+        "nameEn": "flying",
+        "nameKo": "비행"
+      }
+    ],
+    "stats": {
+      "hp": 83,
+      "attack": 80,
+      "defense": 75,
+      "spAttack": 70,
+      "spDefense": 70,
+      "speed": 101
+    },
+    "description": "마하2의 속도로 비행하여 먹이를 찾는다. 그 커다란 발톱은 무기로서도 두려움의 대상이다.",
+    "genus": "새포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/18.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/18.ogg",
+    "evolvesFrom": 17,
+    "evolvesTo": []
+  },
+  {
+    "id": 19,
+    "nameKo": "꼬렛",
+    "nameEn": "rattata",
+    "types": [
+      {
+        "nameEn": "normal",
+        "nameKo": "노말"
+      }
+    ],
+    "stats": {
+      "hp": 30,
+      "attack": 56,
+      "defense": 35,
+      "spAttack": 25,
+      "spDefense": 35,
+      "speed": 72
+    },
+    "description": "2개의 이빨로 뭐든지 일단 갉고 본다. 1마리를 발견했다면 그곳에 40마리는 살고 있을 것이다.",
+    "genus": "쥐포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/19.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/19.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      20
+    ]
+  },
+  {
+    "id": 20,
+    "nameKo": "레트라",
+    "nameEn": "raticate",
+    "types": [
+      {
+        "nameEn": "normal",
+        "nameKo": "노말"
+      }
+    ],
+    "stats": {
+      "hp": 55,
+      "attack": 81,
+      "defense": 60,
+      "spAttack": 50,
+      "spDefense": 70,
+      "speed": 97
+    },
+    "description": "뒷다리에 달린 작은 물갈퀴로 강을 헤엄치는 이유는 물속에 있는 먹이를 잡기 위해서다.",
+    "genus": "쥐포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/20.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/20.ogg",
+    "evolvesFrom": 19,
+    "evolvesTo": []
+  },
+  {
+    "id": 21,
+    "nameKo": "깨비참",
+    "nameEn": "spearow",
+    "types": [
+      {
+        "nameEn": "normal",
+        "nameKo": "노말"
+      },
+      {
+        "nameEn": "flying",
+        "nameKo": "비행"
+      }
+    ],
+    "stats": {
+      "hp": 40,
+      "attack": 60,
+      "defense": 30,
+      "spAttack": 31,
+      "spDefense": 31,
+      "speed": 70
+    },
+    "description": "높이 나는 것에 서투르다. 영역을 지키기 위해 맹렬한 스피드로 날아다닌다.",
+    "genus": "아기새포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/21.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/21.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      22
+    ]
+  },
+  {
+    "id": 22,
+    "nameKo": "깨비드릴조",
+    "nameEn": "fearow",
+    "types": [
+      {
+        "nameEn": "normal",
+        "nameKo": "노말"
+      },
+      {
+        "nameEn": "flying",
+        "nameKo": "비행"
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 65,
+      "spAttack": 61,
+      "spDefense": 61,
+      "speed": 100
+    },
+    "description": "옛날부터 살고 있는 포켓몬. 조금이라도 위험을 감지하면 하늘 높이 날아가 버린다.",
+    "genus": "부리포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/22.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/22.ogg",
+    "evolvesFrom": 21,
+    "evolvesTo": []
+  },
+  {
+    "id": 23,
+    "nameKo": "아보",
+    "nameEn": "ekans",
+    "types": [
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 35,
+      "attack": 60,
+      "defense": 44,
+      "spAttack": 40,
+      "spDefense": 54,
+      "speed": 55
+    },
+    "description": "성장할수록 점점 길어진다. 밤에는 나뭇가지에 몸을 돌돌 말고 쉰다.",
+    "genus": "뱀포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/23.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/23.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      24
+    ]
+  },
+  {
+    "id": 24,
+    "nameKo": "아보크",
+    "nameEn": "arbok",
+    "types": [
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 60,
+      "attack": 95,
+      "defense": 69,
+      "spAttack": 65,
+      "spDefense": 79,
+      "speed": 80
+    },
+    "description": "무서워 보이는 배의 무늬는 연구 결과 6종류 정도의 패턴이 확인되었다.",
+    "genus": "코브라포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/24.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/24.ogg",
+    "evolvesFrom": 23,
+    "evolvesTo": []
+  },
+  {
+    "id": 25,
+    "nameKo": "피카츄",
+    "nameEn": "pikachu",
+    "types": [
+      {
+        "nameEn": "electric",
+        "nameKo": "전기"
+      }
+    ],
+    "stats": {
+      "hp": 35,
+      "attack": 55,
+      "defense": 40,
+      "spAttack": 50,
+      "spDefense": 50,
+      "speed": 90
+    },
+    "description": "서로의 꼬리를 붙여서 전기를 흐르게 하는 게 피카츄 사이의 인사법이다.",
+    "genus": "쥐포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/25.ogg",
+    "evolvesFrom": 172,
+    "evolvesTo": [
+      26
+    ]
+  },
+  {
+    "id": 26,
+    "nameKo": "라이츄",
+    "nameEn": "raichu",
+    "types": [
+      {
+        "nameEn": "electric",
+        "nameKo": "전기"
+      }
+    ],
+    "stats": {
+      "hp": 60,
+      "attack": 90,
+      "defense": 55,
+      "spAttack": 90,
+      "spDefense": 80,
+      "speed": 110
+    },
+    "description": "전기 주머니가 텅 비면 꼬리를 똑바로 세워서 공기 중의 전기를 모은다.",
+    "genus": "쥐포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/26.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/26.ogg",
+    "evolvesFrom": 25,
+    "evolvesTo": []
+  },
+  {
+    "id": 27,
+    "nameKo": "모래두지",
+    "nameEn": "sandshrew",
+    "types": [
+      {
+        "nameEn": "ground",
+        "nameKo": "땅"
+      }
+    ],
+    "stats": {
+      "hp": 50,
+      "attack": 75,
+      "defense": 85,
+      "spAttack": 20,
+      "spDefense": 30,
+      "speed": 40
+    },
+    "description": "땅을 파서 굴을 만든다. 땅속의 단단한 바위도 날카로운 발톱으로 부수며 파고들어 간다.",
+    "genus": "쥐포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/27.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      28
+    ]
+  },
+  {
+    "id": 28,
+    "nameKo": "고지",
+    "nameEn": "sandslash",
+    "types": [
+      {
+        "nameEn": "ground",
+        "nameKo": "땅"
+      }
+    ],
+    "stats": {
+      "hp": 75,
+      "attack": 100,
+      "defense": 110,
+      "spAttack": 45,
+      "spDefense": 55,
+      "speed": 65
+    },
+    "description": "날카로운 발톱으로 찍으며 나무에 오른다. 아래에서 기다리는 모래두지들에게 나무열매를 떨어뜨려 나눠준다.",
+    "genus": "쥐포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/28.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/28.ogg",
+    "evolvesFrom": 27,
+    "evolvesTo": []
+  },
+  {
+    "id": 29,
+    "nameKo": "니드런♀",
+    "nameEn": "nidoran-f",
+    "types": [
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 55,
+      "attack": 47,
+      "defense": 52,
+      "spAttack": 40,
+      "spDefense": 40,
+      "speed": 41
+    },
+    "description": "단단한 앞니로 나무열매를 깨물어 먹는다. 뿔의 끝은 수컷보다 조금 둥그스름하다.",
+    "genus": "독침포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/29.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/29.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      30
+    ]
+  },
+  {
+    "id": 30,
+    "nameKo": "니드리나",
+    "nameEn": "nidorina",
+    "types": [
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 70,
+      "attack": 62,
+      "defense": 67,
+      "spAttack": 55,
+      "spDefense": 55,
+      "speed": 56
+    },
+    "description": "무리에 위험이 닥치면 동료와 결속하여 초음파로 크게 합창한다.",
+    "genus": "독침포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/30.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/30.ogg",
+    "evolvesFrom": 29,
+    "evolvesTo": [
+      31
+    ]
+  },
+  {
+    "id": 31,
+    "nameKo": "니드퀸",
+    "nameEn": "nidoqueen",
+    "types": [
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      },
+      {
+        "nameEn": "ground",
+        "nameKo": "땅"
+      }
+    ],
+    "stats": {
+      "hp": 90,
+      "attack": 92,
+      "defense": 87,
+      "spAttack": 75,
+      "spDefense": 85,
+      "speed": 76
+    },
+    "description": "등의 가시 틈에 새끼를 태우고 달랜다. 이때는 독이 절대 나오지 않는다.",
+    "genus": "드릴포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/31.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/31.ogg",
+    "evolvesFrom": 30,
+    "evolvesTo": []
+  },
+  {
+    "id": 32,
+    "nameKo": "니드런♂",
+    "nameEn": "nidoran-m",
+    "types": [
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 46,
+      "attack": 57,
+      "defense": 40,
+      "spAttack": 40,
+      "spDefense": 40,
+      "speed": 50
+    },
+    "description": "몸집은 작지만 용맹한 성질을 지녔다. 친한 암컷을 지키기 위해 몸을 던져 과감히 싸운다.",
+    "genus": "독침포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/32.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/32.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      33
+    ]
+  },
+  {
+    "id": 33,
+    "nameKo": "니드리노",
+    "nameEn": "nidorino",
+    "types": [
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 61,
+      "attack": 72,
+      "defense": 57,
+      "spAttack": 55,
+      "spDefense": 55,
+      "speed": 65
+    },
+    "description": "다이아몬드보다 단단한 뿔로 암석을 부수며 다닌다. 달의돌을 찾고 있는 것이다.",
+    "genus": "독침포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/33.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/33.ogg",
+    "evolvesFrom": 32,
+    "evolvesTo": [
+      34
+    ]
+  },
+  {
+    "id": 34,
+    "nameKo": "니드킹",
+    "nameEn": "nidoking",
+    "types": [
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      },
+      {
+        "nameEn": "ground",
+        "nameKo": "땅"
+      }
+    ],
+    "stats": {
+      "hp": 81,
+      "attack": 102,
+      "defense": 77,
+      "spAttack": 85,
+      "spDefense": 75,
+      "speed": 85
+    },
+    "description": "날뛰기 시작하면 손쓸 수 없게 되지만 긴 세월 함께 지낸 니드퀸 앞에서는 온순해진다.",
+    "genus": "드릴포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/34.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/34.ogg",
+    "evolvesFrom": 33,
+    "evolvesTo": []
+  },
+  {
+    "id": 35,
+    "nameKo": "삐삐",
+    "nameEn": "clefairy",
+    "types": [
+      {
+        "nameEn": "fairy",
+        "nameKo": "페어리"
+      }
+    ],
+    "stats": {
+      "hp": 70,
+      "attack": 45,
+      "defense": 48,
+      "spAttack": 60,
+      "spDefense": 65,
+      "speed": 35
+    },
+    "description": "애교 있는 몸동작과 울음소리로 귀엽다고 많은 인기를 누리는 포켓몬. 그러나 좀처럼 눈에 띄지 않는다.",
+    "genus": "요정포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/35.ogg",
+    "evolvesFrom": 173,
+    "evolvesTo": [
+      36
+    ]
+  },
+  {
+    "id": 36,
+    "nameKo": "픽시",
+    "nameEn": "clefable",
+    "types": [
+      {
+        "nameEn": "fairy",
+        "nameKo": "페어리"
+      }
+    ],
+    "stats": {
+      "hp": 95,
+      "attack": 70,
+      "defense": 73,
+      "spAttack": 95,
+      "spDefense": 90,
+      "speed": 60
+    },
+    "description": "1km 앞에 떨어진 바늘 소리가 들릴 정도로 귀가 좋아 평소에는 조용한 곳에서 지낸다.",
+    "genus": "요정포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/36.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/36.ogg",
+    "evolvesFrom": 35,
+    "evolvesTo": []
+  },
+  {
+    "id": 37,
+    "nameKo": "식스테일",
+    "nameEn": "vulpix",
+    "types": [
+      {
+        "nameEn": "fire",
+        "nameKo": "불꽃"
+      }
+    ],
+    "stats": {
+      "hp": 38,
+      "attack": 41,
+      "defense": 40,
+      "spAttack": 50,
+      "spDefense": 65,
+      "speed": 65
+    },
+    "description": "6개의 꼬리는 자라면서 털의 결이 좋아지며 아름다워진다. 안으면 살짝 따듯하다.",
+    "genus": "여우포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/37.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/37.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      38
+    ]
+  },
+  {
+    "id": 38,
+    "nameKo": "나인테일",
+    "nameEn": "ninetales",
+    "types": [
+      {
+        "nameEn": "fire",
+        "nameKo": "불꽃"
+      }
+    ],
+    "stats": {
+      "hp": 73,
+      "attack": 76,
+      "defense": 75,
+      "spAttack": 81,
+      "spDefense": 100,
+      "speed": 100
+    },
+    "description": "머리가 좋고 집념이 강하다. 장난으로 꼬리를 잡으면 1000년 동안 화를 입는다고 한다.",
+    "genus": "여우포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/38.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/38.ogg",
+    "evolvesFrom": 37,
+    "evolvesTo": []
+  },
+  {
+    "id": 39,
+    "nameKo": "푸린",
+    "nameEn": "jigglypuff",
+    "types": [
+      {
+        "nameEn": "normal",
+        "nameKo": "노말"
+      },
+      {
+        "nameEn": "fairy",
+        "nameKo": "페어리"
+      }
+    ],
+    "stats": {
+      "hp": 115,
+      "attack": 45,
+      "defense": 20,
+      "spAttack": 45,
+      "spDefense": 25,
+      "speed": 20
+    },
+    "description": "목소리 파장을 자유자재로 바꾸어 들으면 반드시 잠드는 신비한 멜로디를 노래한다.",
+    "genus": "풍선포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/39.ogg",
+    "evolvesFrom": 174,
+    "evolvesTo": [
+      40
+    ]
+  },
+  {
+    "id": 40,
+    "nameKo": "푸크린",
+    "nameEn": "wigglytuff",
+    "types": [
+      {
+        "nameEn": "normal",
+        "nameKo": "노말"
+      },
+      {
+        "nameEn": "fairy",
+        "nameKo": "페어리"
+      }
+    ],
+    "stats": {
+      "hp": 140,
+      "attack": 70,
+      "defense": 45,
+      "spAttack": 85,
+      "spDefense": 50,
+      "speed": 45
+    },
+    "description": "얇고 고운 털을 가졌다. 특히 이마에 동그랗게 말린 털은 하늘을 날 듯한 최고의 감촉을 지녔다.",
+    "genus": "풍선포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/40.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/40.ogg",
+    "evolvesFrom": 39,
+    "evolvesTo": []
+  },
+  {
+    "id": 41,
+    "nameKo": "주뱃",
+    "nameEn": "zubat",
+    "types": [
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      },
+      {
+        "nameEn": "flying",
+        "nameKo": "비행"
+      }
+    ],
+    "stats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 35,
+      "spAttack": 30,
+      "spDefense": 40,
+      "speed": 55
+    },
+    "description": "볕이 들지 않는 동굴에 산다. 아침이 되면 동료들끼리 모여 서로의 온기를 나누면서 잔다.",
+    "genus": "박쥐포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/41.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/41.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      42
+    ]
+  },
+  {
+    "id": 42,
+    "nameKo": "골뱃",
+    "nameEn": "golbat",
+    "types": [
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      },
+      {
+        "nameEn": "flying",
+        "nameKo": "비행"
+      }
+    ],
+    "stats": {
+      "hp": 75,
+      "attack": 80,
+      "defense": 70,
+      "spAttack": 65,
+      "spDefense": 75,
+      "speed": 90
+    },
+    "description": "작은 다리로 능숙하게 걷는다. 자고 있는 먹이에게 살며시 다가가 이빨을 꽂아 피를 빨아먹는다.",
+    "genus": "박쥐포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/42.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/42.ogg",
+    "evolvesFrom": 41,
+    "evolvesTo": [
+      169
+    ]
+  },
+  {
+    "id": 43,
+    "nameKo": "뚜벅쵸",
+    "nameEn": "oddish",
+    "types": [
+      {
+        "nameEn": "grass",
+        "nameKo": "풀"
+      },
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 45,
+      "attack": 50,
+      "defense": 55,
+      "spAttack": 75,
+      "spDefense": 65,
+      "speed": 30
+    },
+    "description": "낮에는 태양을 피하기 위해 차가운 땅속에 들어가 있다. 달빛을 쬐어 성장한다.",
+    "genus": "잡초포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/43.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/43.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      44
+    ]
+  },
+  {
+    "id": 44,
+    "nameKo": "냄새꼬",
+    "nameEn": "gloom",
+    "types": [
+      {
+        "nameEn": "grass",
+        "nameKo": "풀"
+      },
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 60,
+      "attack": 65,
+      "defense": 70,
+      "spAttack": 85,
+      "spDefense": 75,
+      "speed": 40
+    },
+    "description": "침처럼 보이는 달콤한 꿀은 매우 끈적거려서 묻으면 좀처럼 떨어지지 않는다.",
+    "genus": "잡초포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/44.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/44.ogg",
+    "evolvesFrom": 43,
+    "evolvesTo": [
+      45,
+      182
+    ]
+  },
+  {
+    "id": 45,
+    "nameKo": "라플레시아",
+    "nameEn": "vileplume",
+    "types": [
+      {
+        "nameEn": "grass",
+        "nameKo": "풀"
+      },
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 75,
+      "attack": 80,
+      "defense": 85,
+      "spAttack": 110,
+      "spDefense": 90,
+      "speed": 50
+    },
+    "description": "꽃잎이 클수록 많은 꽃가루를 만들어 내지만 머리가 무거워서 지쳐버린다고 한다.",
+    "genus": "꽃포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/45.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/45.ogg",
+    "evolvesFrom": 44,
+    "evolvesTo": []
+  },
+  {
+    "id": 46,
+    "nameKo": "파라스",
+    "nameEn": "paras",
+    "types": [
+      {
+        "nameEn": "bug",
+        "nameKo": "벌레"
+      },
+      {
+        "nameEn": "grass",
+        "nameKo": "풀"
+      }
+    ],
+    "stats": {
+      "hp": 35,
+      "attack": 70,
+      "defense": 55,
+      "spAttack": 45,
+      "spDefense": 55,
+      "speed": 25
+    },
+    "description": "구멍을 파서 나무뿌리로부터 영양을 섭취하지만 대부분은 등에 있는 버섯에게 빼앗긴다.",
+    "genus": "버섯포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/46.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/46.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      47
+    ]
+  },
+  {
+    "id": 47,
+    "nameKo": "파라섹트",
+    "nameEn": "parasect",
+    "types": [
+      {
+        "nameEn": "bug",
+        "nameKo": "벌레"
+      },
+      {
+        "nameEn": "grass",
+        "nameKo": "풀"
+      }
+    ],
+    "stats": {
+      "hp": 60,
+      "attack": 95,
+      "defense": 80,
+      "spAttack": 60,
+      "spDefense": 80,
+      "speed": 30
+    },
+    "description": "계속 진액을 빨아 먹혀서 이제는 벌레가 아니라 등에 있는 버섯이 생각하고 있는 듯하다.",
+    "genus": "버섯포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/47.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/47.ogg",
+    "evolvesFrom": 46,
+    "evolvesTo": []
+  },
+  {
+    "id": 48,
+    "nameKo": "콘팡",
+    "nameEn": "venonat",
+    "types": [
+      {
+        "nameEn": "bug",
+        "nameKo": "벌레"
+      },
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 60,
+      "attack": 55,
+      "defense": 50,
+      "spAttack": 40,
+      "spDefense": 55,
+      "speed": 45
+    },
+    "description": "레이더 역할을 하는 큰 눈은 밝은 곳에서 보면 작은 눈이 모여서 이루어진 것임을 알 수 있다.",
+    "genus": "곤충포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/48.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/48.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      49
+    ]
+  },
+  {
+    "id": 49,
+    "nameKo": "도나리",
+    "nameEn": "venomoth",
+    "types": [
+      {
+        "nameEn": "bug",
+        "nameKo": "벌레"
+      },
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 70,
+      "attack": 65,
+      "defense": 60,
+      "spAttack": 90,
+      "spDefense": 75,
+      "speed": 90
+    },
+    "description": "날개의 인분은 몸에 묻으면 좀처럼 떨어지지 않는다. 게다가 거기에서 독성분이 스며든다.",
+    "genus": "독나방포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/49.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/49.ogg",
+    "evolvesFrom": 48,
+    "evolvesTo": []
+  },
+  {
+    "id": 50,
+    "nameKo": "디그다",
+    "nameEn": "diglett",
+    "types": [
+      {
+        "nameEn": "ground",
+        "nameKo": "땅"
+      }
+    ],
+    "stats": {
+      "hp": 10,
+      "attack": 55,
+      "defense": 25,
+      "spAttack": 35,
+      "spDefense": 45,
+      "speed": 95
+    },
+    "description": "얕은 땅속을 이동한다. 굴을 파며 다닌 곳은 지면이 솟아 있기 때문에 바로 알 수 있다.",
+    "genus": "두더지포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/50.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      51
+    ]
+  },
+  {
+    "id": 51,
+    "nameKo": "닥트리오",
+    "nameEn": "dugtrio",
+    "types": [
+      {
+        "nameEn": "ground",
+        "nameKo": "땅"
+      }
+    ],
+    "stats": {
+      "hp": 35,
+      "attack": 100,
+      "defense": 50,
+      "spAttack": 50,
+      "spDefense": 70,
+      "speed": 120
+    },
+    "description": "지하 100km까지 파고들 수 있는 파워를 간직한 세쌍둥이 디그다. 땅 밑은 아무도 모른다.",
+    "genus": "두더지포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/51.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/51.ogg",
+    "evolvesFrom": 50,
+    "evolvesTo": []
+  },
+  {
+    "id": 52,
+    "nameKo": "나옹",
+    "nameEn": "meowth",
+    "types": [
+      {
+        "nameEn": "normal",
+        "nameKo": "노말"
+      }
+    ],
+    "stats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 35,
+      "spAttack": 40,
+      "spDefense": 40,
+      "speed": 90
+    },
+    "description": "이마의 금화가 더러워지지 않도록 바지런히 얼굴을 씻는다. 가라르의 나옹과는 사이가 나쁘다.",
+    "genus": "요괴고양이포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/52.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/52.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      53,
+      863
+    ]
+  },
+  {
+    "id": 53,
+    "nameKo": "페르시온",
+    "nameEn": "persian",
+    "types": [
+      {
+        "nameEn": "normal",
+        "nameKo": "노말"
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "attack": 70,
+      "defense": 60,
+      "spAttack": 65,
+      "spDefense": 65,
+      "speed": 115
+    },
+    "description": "움직임은 우아하고 품위 있다. 야만스러운 나이킹과는 잘 맞지 않아 서로를 멸시한다.",
+    "genus": "샴고양이포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/53.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/53.ogg",
+    "evolvesFrom": 52,
+    "evolvesTo": []
+  },
+  {
+    "id": 54,
+    "nameKo": "고라파덕",
+    "nameEn": "psyduck",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      }
+    ],
+    "stats": {
+      "hp": 50,
+      "attack": 52,
+      "defense": 48,
+      "spAttack": 65,
+      "spDefense": 50,
+      "speed": 55
+    },
+    "description": "스트레스가 쌓이면 두통이 심해진다. 강력한 염동력으로 주위를 압도한다.",
+    "genus": "오리포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/54.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/54.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      55
+    ]
+  },
+  {
+    "id": 55,
+    "nameKo": "골덕",
+    "nameEn": "golduck",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      }
+    ],
+    "stats": {
+      "hp": 80,
+      "attack": 82,
+      "defense": 78,
+      "spAttack": 95,
+      "spDefense": 80,
+      "speed": 85
+    },
+    "description": "강을 더럽힌 사람을 물속으로 끌어들여 데려간다는 옛날이야기가 전해져 오고 있다.",
+    "genus": "오리포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/55.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/55.ogg",
+    "evolvesFrom": 54,
+    "evolvesTo": []
+  },
+  {
+    "id": 56,
+    "nameKo": "망키",
+    "nameEn": "mankey",
+    "types": [
+      {
+        "nameEn": "fighting",
+        "nameKo": "격투"
+      }
+    ],
+    "stats": {
+      "hp": 40,
+      "attack": 80,
+      "defense": 35,
+      "spAttack": 35,
+      "spDefense": 45,
+      "speed": 70
+    },
+    "description": "몸이 가벼워 나무 위에서 생활한다. 사소한 일로 기분이 나빠져 주변에 있는 것에 덤벼든다.",
+    "genus": "돈숭이포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/56.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/56.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      57
+    ]
+  },
+  {
+    "id": 57,
+    "nameKo": "성원숭",
+    "nameEn": "primeape",
+    "types": [
+      {
+        "nameEn": "fighting",
+        "nameKo": "격투"
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "attack": 105,
+      "defense": 60,
+      "spAttack": 60,
+      "spDefense": 70,
+      "speed": 95
+    },
+    "description": "주위에 아무도 없을 때만은 화를 내지 않고 있다. 그러나 그 모습을 보기가 어렵다.",
+    "genus": "돈숭이포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/57.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/57.ogg",
+    "evolvesFrom": 56,
+    "evolvesTo": [
+      979
+    ]
+  },
+  {
+    "id": 58,
+    "nameKo": "가디",
+    "nameEn": "growlithe",
+    "types": [
+      {
+        "nameEn": "fire",
+        "nameKo": "불꽃"
+      }
+    ],
+    "stats": {
+      "hp": 55,
+      "attack": 70,
+      "defense": 45,
+      "spAttack": 70,
+      "spDefense": 50,
+      "speed": 60
+    },
+    "description": "충직한 성격으로 자신의 트레이너를 지키기 위해 필사적으로 상대방에게 짖어댄다.",
+    "genus": "강아지포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/58.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/58.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      59
+    ]
+  },
+  {
+    "id": 59,
+    "nameKo": "윈디",
+    "nameEn": "arcanine",
+    "types": [
+      {
+        "nameEn": "fire",
+        "nameKo": "불꽃"
+      }
+    ],
+    "stats": {
+      "hp": 90,
+      "attack": 110,
+      "defense": 80,
+      "spAttack": 100,
+      "spDefense": 80,
+      "speed": 95
+    },
+    "description": "옛날부터 많은 사람의 마음을 사로잡은 아름다운 포켓몬이다. 마치 나는 것처럼 경쾌하게 달린다.",
+    "genus": "전설포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/59.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/59.ogg",
+    "evolvesFrom": 58,
+    "evolvesTo": []
+  },
+  {
+    "id": 60,
+    "nameKo": "발챙이",
+    "nameEn": "poliwag",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      }
+    ],
+    "stats": {
+      "hp": 40,
+      "attack": 50,
+      "defense": 40,
+      "spAttack": 40,
+      "spDefense": 40,
+      "speed": 90
+    },
+    "description": "유속이 빠른 강에서는 두꺼운 입술을 흡반처럼 사용해 바위에 달라붙는다.",
+    "genus": "올챙이포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/60.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/60.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      61
+    ]
+  },
+  {
+    "id": 61,
+    "nameKo": "슈륙챙이",
+    "nameEn": "poliwhirl",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "attack": 65,
+      "defense": 65,
+      "spAttack": 50,
+      "spDefense": 50,
+      "speed": 90
+    },
+    "description": "미끈미끈한 점액 형태의 땀을 흘린다. 적에게 붙잡혀도 스르륵 빠져나와 도망친다.",
+    "genus": "올챙이포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/61.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/61.ogg",
+    "evolvesFrom": 60,
+    "evolvesTo": [
+      62,
+      186
+    ]
+  },
+  {
+    "id": 62,
+    "nameKo": "강챙이",
+    "nameEn": "poliwrath",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      },
+      {
+        "nameEn": "fighting",
+        "nameKo": "격투"
+      }
+    ],
+    "stats": {
+      "hp": 90,
+      "attack": 95,
+      "defense": 95,
+      "spAttack": 70,
+      "spDefense": 90,
+      "speed": 70
+    },
+    "description": "헤엄뿐만 아니라 격투기도 특기다. 단련한 팔로 호쾌하게 펀치를 날린다.",
+    "genus": "올챙이포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/62.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/62.ogg",
+    "evolvesFrom": 61,
+    "evolvesTo": []
+  },
+  {
+    "id": 63,
+    "nameKo": "캐이시",
+    "nameEn": "abra",
+    "types": [
+      {
+        "nameEn": "psychic",
+        "nameKo": "에스퍼"
+      }
+    ],
+    "stats": {
+      "hp": 25,
+      "attack": 20,
+      "defense": 15,
+      "spAttack": 105,
+      "spDefense": 55,
+      "speed": 90
+    },
+    "description": "잠이 든 상태에서 순간이동이 가능하다. 깊이 잠들수록 먼 곳으로 이동한다고 한다.",
+    "genus": "초능력포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/63.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/63.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      64
+    ]
+  },
+  {
+    "id": 64,
+    "nameKo": "윤겔라",
+    "nameEn": "kadabra",
+    "types": [
+      {
+        "nameEn": "psychic",
+        "nameKo": "에스퍼"
+      }
+    ],
+    "stats": {
+      "hp": 40,
+      "attack": 35,
+      "defense": 30,
+      "spAttack": 120,
+      "spDefense": 70,
+      "speed": 105
+    },
+    "description": "염동력의 위력은 절대적이다. 진화에 대비하여 이마에 있는 별에 사이코 파워를 비축하고 있다.",
+    "genus": "초능력포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/64.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/64.ogg",
+    "evolvesFrom": 63,
+    "evolvesTo": [
+      65
+    ]
+  },
+  {
+    "id": 65,
+    "nameKo": "후딘",
+    "nameEn": "alakazam",
+    "types": [
+      {
+        "nameEn": "psychic",
+        "nameKo": "에스퍼"
+      }
+    ],
+    "stats": {
+      "hp": 55,
+      "attack": 50,
+      "defense": 45,
+      "spAttack": 135,
+      "spDefense": 95,
+      "speed": 120
+    },
+    "description": "강력한 초능력을 구사한다. 양손에 든 숟가락은 그 힘으로 만들어낸 것이라고 한다.",
+    "genus": "초능력포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/65.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/65.ogg",
+    "evolvesFrom": 64,
+    "evolvesTo": []
+  },
+  {
+    "id": 66,
+    "nameKo": "알통몬",
+    "nameEn": "machop",
+    "types": [
+      {
+        "nameEn": "fighting",
+        "nameKo": "격투"
+      }
+    ],
+    "stats": {
+      "hp": 70,
+      "attack": 80,
+      "defense": 50,
+      "spAttack": 35,
+      "spDefense": 35,
+      "speed": 35
+    },
+    "description": "언제나 파워풀하다. 체력이 남아돌기 때문에 심심풀이로 바위를 들어 올리며 더 강해진다.",
+    "genus": "괴력포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/66.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/66.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      67
+    ]
+  },
+  {
+    "id": 67,
+    "nameKo": "근육몬",
+    "nameEn": "machoke",
+    "types": [
+      {
+        "nameEn": "fighting",
+        "nameKo": "격투"
+      }
+    ],
+    "stats": {
+      "hp": 80,
+      "attack": 100,
+      "defense": 70,
+      "spAttack": 50,
+      "spDefense": 60,
+      "speed": 45
+    },
+    "description": "지치지 않는 강인한 육체를 가졌다. 무거운 물건을 옮기는 등의 일을 돕는다.",
+    "genus": "괴력포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/67.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/67.ogg",
+    "evolvesFrom": 66,
+    "evolvesTo": [
+      68
+    ]
+  },
+  {
+    "id": 68,
+    "nameKo": "괴력몬",
+    "nameEn": "machamp",
+    "types": [
+      {
+        "nameEn": "fighting",
+        "nameKo": "격투"
+      }
+    ],
+    "stats": {
+      "hp": 90,
+      "attack": 130,
+      "defense": 80,
+      "spAttack": 65,
+      "spDefense": 85,
+      "speed": 55
+    },
+    "description": "4개의 팔은 생각하는 것보다 빠르게 반사적으로 움직이며 여러 발의 펀치를 날린다.",
+    "genus": "괴력포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/68.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/68.ogg",
+    "evolvesFrom": 67,
+    "evolvesTo": []
+  },
+  {
+    "id": 69,
+    "nameKo": "모다피",
+    "nameEn": "bellsprout",
+    "types": [
+      {
+        "nameEn": "grass",
+        "nameKo": "풀"
+      },
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 50,
+      "attack": 75,
+      "defense": 35,
+      "spAttack": 70,
+      "spDefense": 30,
+      "speed": 40
+    },
+    "description": "온도가 높고 습기가 있는 장소를 좋아한다. 덩굴을 사용해 작은 벌레를 잡아먹는다.",
+    "genus": "꽃포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/69.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/69.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      70
+    ]
+  },
+  {
+    "id": 70,
+    "nameKo": "우츠동",
+    "nameEn": "weepinbell",
+    "types": [
+      {
+        "nameEn": "grass",
+        "nameKo": "풀"
+      },
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 50,
+      "spAttack": 85,
+      "spDefense": 45,
+      "speed": 55
+    },
+    "description": "배가 고프면 움직이는 것을 닥치는 대로 삼킨 다음 용해액으로 마무리한다.",
+    "genus": "파리잡이포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/70.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/70.ogg",
+    "evolvesFrom": 69,
+    "evolvesTo": [
+      71
+    ]
+  },
+  {
+    "id": 71,
+    "nameKo": "우츠보트",
+    "nameEn": "victreebel",
+    "types": [
+      {
+        "nameEn": "grass",
+        "nameKo": "풀"
+      },
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 80,
+      "attack": 105,
+      "defense": 65,
+      "spAttack": 100,
+      "spDefense": 70,
+      "speed": 70
+    },
+    "description": "꿀 냄새로 먹이를 끌어들인다. 입안에 넣은 것은 하루 만에 뼈까지 녹여버린다고 한다.",
+    "genus": "파리잡이포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/71.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/71.ogg",
+    "evolvesFrom": 70,
+    "evolvesTo": []
+  },
+  {
+    "id": 72,
+    "nameKo": "왕눈해",
+    "nameEn": "tentacool",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      },
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 40,
+      "attack": 40,
+      "defense": 35,
+      "spAttack": 50,
+      "spDefense": 100,
+      "speed": 70
+    },
+    "description": "몸의 대부분이 수분이어서 바닷속에서는 물과 동화되어 매우 구분하기 힘들다.",
+    "genus": "해파리포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/72.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/72.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      73
+    ]
+  },
+  {
+    "id": 73,
+    "nameKo": "독파리",
+    "nameEn": "tentacruel",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      },
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 80,
+      "attack": 70,
+      "defense": 65,
+      "spAttack": 80,
+      "spDefense": 120,
+      "speed": 100
+    },
+    "description": "80개의 촉수는 자유롭게 늘어났다가 줄어든다. 그물처럼 펼쳐서 먹이를 잡고 독바늘로 찌른다.",
+    "genus": "해파리포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/73.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/73.ogg",
+    "evolvesFrom": 72,
+    "evolvesTo": []
+  },
+  {
+    "id": 74,
+    "nameKo": "꼬마돌",
+    "nameEn": "geodude",
+    "types": [
+      {
+        "nameEn": "rock",
+        "nameKo": "바위"
+      },
+      {
+        "nameEn": "ground",
+        "nameKo": "땅"
+      }
+    ],
+    "stats": {
+      "hp": 40,
+      "attack": 80,
+      "defense": 100,
+      "spAttack": 30,
+      "spDefense": 30,
+      "speed": 20
+    },
+    "description": "산길 등에 많이 서식한다. 실수로 밟으면 화를 내므로 주의가 필요하다.",
+    "genus": "암석포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/74.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/74.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      75
+    ]
+  },
+  {
+    "id": 75,
+    "nameKo": "데구리",
+    "nameEn": "graveler",
+    "types": [
+      {
+        "nameEn": "rock",
+        "nameKo": "바위"
+      },
+      {
+        "nameEn": "ground",
+        "nameKo": "땅"
+      }
+    ],
+    "stats": {
+      "hp": 55,
+      "attack": 95,
+      "defense": 115,
+      "spAttack": 45,
+      "spDefense": 45,
+      "speed": 35
+    },
+    "description": "산길에서 자주 굴러다닌다. 가는 길에 무엇이 있든 전혀 신경 쓰지 않는다.",
+    "genus": "암석포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/75.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/75.ogg",
+    "evolvesFrom": 74,
+    "evolvesTo": [
+      76
+    ]
+  },
+  {
+    "id": 76,
+    "nameKo": "딱구리",
+    "nameEn": "golem",
+    "types": [
+      {
+        "nameEn": "rock",
+        "nameKo": "바위"
+      },
+      {
+        "nameEn": "ground",
+        "nameKo": "땅"
+      }
+    ],
+    "stats": {
+      "hp": 80,
+      "attack": 120,
+      "defense": 130,
+      "spAttack": 55,
+      "spDefense": 65,
+      "speed": 45
+    },
+    "description": "탈피한 직후에는 전체가 하얗고 부드럽지만 금방 공기와 접촉해서 단단해진다.",
+    "genus": "메가톤포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/76.ogg",
+    "evolvesFrom": 75,
+    "evolvesTo": []
+  },
+  {
+    "id": 77,
+    "nameKo": "포니타",
+    "nameEn": "ponyta",
+    "types": [
+      {
+        "nameEn": "fire",
+        "nameKo": "불꽃"
+      }
+    ],
+    "stats": {
+      "hp": 50,
+      "attack": 85,
+      "defense": 55,
+      "spAttack": 65,
+      "spDefense": 65,
+      "speed": 90
+    },
+    "description": "포니타에게 인정받으면 타오르는 갈기를 만져도 뜨거움을 느끼지 않게 된다.",
+    "genus": "불의말포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/77.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/77.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      78
+    ]
+  },
+  {
+    "id": 78,
+    "nameKo": "날쌩마",
+    "nameEn": "rapidash",
+    "types": [
+      {
+        "nameEn": "fire",
+        "nameKo": "불꽃"
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "attack": 100,
+      "defense": 70,
+      "spAttack": 80,
+      "spDefense": 80,
+      "speed": 105
+    },
+    "description": "가장 발이 빠른 날쌩마가 리더가 되어 무리가 갈 장소나 달리는 속도를 정한다.",
+    "genus": "불의말포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/78.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/78.ogg",
+    "evolvesFrom": 77,
+    "evolvesTo": []
+  },
+  {
+    "id": 79,
+    "nameKo": "야돈",
+    "nameEn": "slowpoke",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      },
+      {
+        "nameEn": "psychic",
+        "nameKo": "에스퍼"
+      }
+    ],
+    "stats": {
+      "hp": 90,
+      "attack": 65,
+      "defense": 65,
+      "spAttack": 40,
+      "spDefense": 40,
+      "speed": 15
+    },
+    "description": "꼬리를 물에 담가두면 단맛이 배어 나오기 때문에 이를 미끼로 포켓몬을 유인해서 낚는다.",
+    "genus": "얼간이포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/79.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/79.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      80,
+      199
+    ]
+  },
+  {
+    "id": 80,
+    "nameKo": "야도란",
+    "nameEn": "slowbro",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      },
+      {
+        "nameEn": "psychic",
+        "nameKo": "에스퍼"
+      }
+    ],
+    "stats": {
+      "hp": 95,
+      "attack": 75,
+      "defense": 110,
+      "spAttack": 100,
+      "spDefense": 80,
+      "speed": 30
+    },
+    "description": "셀러에게 물린 충격으로 두 발로 걸을 수 있게 되었다. 셀러가 떨어지면 야돈으로 돌아간다고 한다.",
+    "genus": "기생포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/80.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/80.ogg",
+    "evolvesFrom": 79,
+    "evolvesTo": []
+  },
+  {
+    "id": 81,
+    "nameKo": "코일",
+    "nameEn": "magnemite",
+    "types": [
+      {
+        "nameEn": "electric",
+        "nameKo": "전기"
+      },
+      {
+        "nameEn": "steel",
+        "nameKo": "강철"
+      }
+    ],
+    "stats": {
+      "hp": 25,
+      "attack": 35,
+      "defense": 70,
+      "spAttack": 95,
+      "spDefense": 55,
+      "speed": 45
+    },
+    "description": "전기를 먹으며 살아간다. 좌우의 유닛에서 전기자석파를 방사하며 하늘을 난다.",
+    "genus": "자석포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/81.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/81.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      82
+    ]
+  },
+  {
+    "id": 82,
+    "nameKo": "레어코일",
+    "nameEn": "magneton",
+    "types": [
+      {
+        "nameEn": "electric",
+        "nameKo": "전기"
+      },
+      {
+        "nameEn": "steel",
+        "nameKo": "강철"
+      }
+    ],
+    "stats": {
+      "hp": 50,
+      "attack": 60,
+      "defense": 95,
+      "spAttack": 120,
+      "spDefense": 70,
+      "speed": 70
+    },
+    "description": "강한 자력을 끊임없이 발산한다. 레어코일이 접근하면 대부분의 컴퓨터에 이상 현상이 발생한다.",
+    "genus": "자석포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/82.ogg",
+    "evolvesFrom": 81,
+    "evolvesTo": [
+      462
+    ]
+  },
+  {
+    "id": 83,
+    "nameKo": "파오리",
+    "nameEn": "farfetchd",
+    "types": [
+      {
+        "nameEn": "normal",
+        "nameKo": "노말"
+      },
+      {
+        "nameEn": "flying",
+        "nameKo": "비행"
+      }
+    ],
+    "stats": {
+      "hp": 52,
+      "attack": 90,
+      "defense": 55,
+      "spAttack": 58,
+      "spDefense": 62,
+      "speed": 60
+    },
+    "description": "식물의 줄기로 싸운다. 줄기를 휘두르는 방식에 따라 몇 종류의 유파가 있는 듯하다.",
+    "genus": "청둥오리포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/83.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/83.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      865
+    ]
+  },
+  {
+    "id": 84,
+    "nameKo": "두두",
+    "nameEn": "doduo",
+    "types": [
+      {
+        "nameEn": "normal",
+        "nameKo": "노말"
+      },
+      {
+        "nameEn": "flying",
+        "nameKo": "비행"
+      }
+    ],
+    "stats": {
+      "hp": 35,
+      "attack": 85,
+      "defense": 45,
+      "spAttack": 35,
+      "spDefense": 35,
+      "speed": 75
+    },
+    "description": "날개가 짧아서 하늘을 나는 것은 서투르지만 대신 발달한 다리로 빠르게 달릴 수 있다.",
+    "genus": "쌍둥이새포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/84.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/84.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      85
+    ]
+  },
+  {
+    "id": 85,
+    "nameKo": "두트리오",
+    "nameEn": "dodrio",
+    "types": [
+      {
+        "nameEn": "normal",
+        "nameKo": "노말"
+      },
+      {
+        "nameEn": "flying",
+        "nameKo": "비행"
+      }
+    ],
+    "stats": {
+      "hp": 60,
+      "attack": 110,
+      "defense": 70,
+      "spAttack": 60,
+      "spDefense": 60,
+      "speed": 110
+    },
+    "description": "두두의 머리 중 한 쪽이 분열한 변종. 초원을 시속 60km로 달린다.",
+    "genus": "세쌍둥이새포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/85.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/85.ogg",
+    "evolvesFrom": 84,
+    "evolvesTo": []
+  },
+  {
+    "id": 86,
+    "nameKo": "쥬쥬",
+    "nameEn": "seel",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "attack": 45,
+      "defense": 55,
+      "spAttack": 45,
+      "spDefense": 70,
+      "speed": 45
+    },
+    "description": "얼어붙을 정도로 추운 곳을 좋아한다. 영하 10도 정도의 물속에서 기분 좋게 헤엄친다.",
+    "genus": "강치포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/86.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/86.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      87
+    ]
+  },
+  {
+    "id": 87,
+    "nameKo": "쥬레곤",
+    "nameEn": "dewgong",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      },
+      {
+        "nameEn": "ice",
+        "nameKo": "얼음"
+      }
+    ],
+    "stats": {
+      "hp": 90,
+      "attack": 70,
+      "defense": 80,
+      "spAttack": 70,
+      "spDefense": 95,
+      "speed": 70
+    },
+    "description": "온몸이 눈처럼 새하얗다. 추위에 강해 얼음이 떠 있는 바다도 기운차게 헤엄쳐 다닌다.",
+    "genus": "강치포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/87.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/87.ogg",
+    "evolvesFrom": 86,
+    "evolvesTo": []
+  },
+  {
+    "id": 88,
+    "nameKo": "질퍽이",
+    "nameEn": "grimer",
+    "types": [
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 80,
+      "attack": 80,
+      "defense": 50,
+      "spAttack": 40,
+      "spDefense": 50,
+      "speed": 25
+    },
+    "description": "진흙이 뭉쳐져서 태어났다. 악취 때문에 건드릴 엄두가 안 나고 지나간 자리에는 풀 한 포기 나지 않는다.",
+    "genus": "진흙포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/88.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/88.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      89
+    ]
+  },
+  {
+    "id": 89,
+    "nameKo": "질뻐기",
+    "nameEn": "muk",
+    "types": [
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 105,
+      "attack": 105,
+      "defense": 75,
+      "spAttack": 65,
+      "spDefense": 100,
+      "speed": 50
+    },
+    "description": "악취가 심하다! 기절할 정도로 강렬하지만 질뻐기는 코가 퇴화해서 냄새를 맡지 못한다.",
+    "genus": "진흙포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/89.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/89.ogg",
+    "evolvesFrom": 88,
+    "evolvesTo": []
+  },
+  {
+    "id": 90,
+    "nameKo": "셀러",
+    "nameEn": "shellder",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      }
+    ],
+    "stats": {
+      "hp": 30,
+      "attack": 65,
+      "defense": 100,
+      "spAttack": 45,
+      "spDefense": 25,
+      "speed": 40
+    },
+    "description": "단단한 껍데기는 어떤 공격도 튕겨낸다. 껍데기를 열었을 때 안쪽을 공격당하는 것에는 약하다.",
+    "genus": "두조개포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/90.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/90.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      91
+    ]
+  },
+  {
+    "id": 91,
+    "nameKo": "파르셀",
+    "nameEn": "cloyster",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      },
+      {
+        "nameEn": "ice",
+        "nameKo": "얼음"
+      }
+    ],
+    "stats": {
+      "hp": 50,
+      "attack": 95,
+      "defense": 180,
+      "spAttack": 85,
+      "spDefense": 45,
+      "speed": 70
+    },
+    "description": "한번 껍질을 닫아버리면 어떤 괴력의 소유자도 여는 것은 불가능하다.",
+    "genus": "두조개포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/91.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/91.ogg",
+    "evolvesFrom": 90,
+    "evolvesTo": []
+  },
+  {
+    "id": 92,
+    "nameKo": "고오스",
+    "nameEn": "gastly",
+    "types": [
+      {
+        "nameEn": "ghost",
+        "nameKo": "고스트"
+      },
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 30,
+      "attack": 35,
+      "defense": 30,
+      "spAttack": 100,
+      "spDefense": 35,
+      "speed": 80
+    },
+    "description": "몸은 옅은 가스로 되어 있어 어디든지 숨어들어 가지만 바람이 불면 날아가 버린다.",
+    "genus": "가스포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/92.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      93
+    ]
+  },
+  {
+    "id": 93,
+    "nameKo": "고우스트",
+    "nameEn": "haunter",
+    "types": [
+      {
+        "nameEn": "ghost",
+        "nameKo": "고스트"
+      },
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 45,
+      "attack": 50,
+      "defense": 45,
+      "spAttack": 115,
+      "spDefense": 55,
+      "speed": 95
+    },
+    "description": "어둠 속에서 아무도 없는데도 누군가가 보고 있다는 느낌이 들면 그곳에 고우스트가 있는 것이다.",
+    "genus": "가스포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/93.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/93.ogg",
+    "evolvesFrom": 92,
+    "evolvesTo": [
+      94
+    ]
+  },
+  {
+    "id": 94,
+    "nameKo": "팬텀",
+    "nameEn": "gengar",
+    "types": [
+      {
+        "nameEn": "ghost",
+        "nameKo": "고스트"
+      },
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 60,
+      "attack": 65,
+      "defense": 60,
+      "spAttack": 130,
+      "spDefense": 75,
+      "speed": 110
+    },
+    "description": "산에서 조난하면 목숨을 빼앗기 위해 어둠 속에서 나타난다고 한다.",
+    "genus": "그림자포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/94.ogg",
+    "evolvesFrom": 93,
+    "evolvesTo": []
+  },
+  {
+    "id": 95,
+    "nameKo": "롱스톤",
+    "nameEn": "onix",
+    "types": [
+      {
+        "nameEn": "rock",
+        "nameKo": "바위"
+      },
+      {
+        "nameEn": "ground",
+        "nameKo": "땅"
+      }
+    ],
+    "stats": {
+      "hp": 35,
+      "attack": 45,
+      "defense": 160,
+      "spAttack": 30,
+      "spDefense": 45,
+      "speed": 70
+    },
+    "description": "크고 튼튼한 몸을 뒤틀고 꼬아서 시속 80km로 힘차게 땅을 파나간다.",
+    "genus": "돌뱀포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/95.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      208
+    ]
+  },
+  {
+    "id": 96,
+    "nameKo": "슬리프",
+    "nameEn": "drowzee",
+    "types": [
+      {
+        "nameEn": "psychic",
+        "nameKo": "에스퍼"
+      }
+    ],
+    "stats": {
+      "hp": 60,
+      "attack": 48,
+      "defense": 45,
+      "spAttack": 43,
+      "spDefense": 90,
+      "speed": 42
+    },
+    "description": "언제나 함께 잠들다 보면 가끔 옛날에 먹었던 꿈을 보여줄 때가 있다.",
+    "genus": "최면포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/96.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/96.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      97
+    ]
+  },
+  {
+    "id": 97,
+    "nameKo": "슬리퍼",
+    "nameEn": "hypno",
+    "types": [
+      {
+        "nameEn": "psychic",
+        "nameKo": "에스퍼"
+      }
+    ],
+    "stats": {
+      "hp": 85,
+      "attack": 73,
+      "defense": 70,
+      "spAttack": 73,
+      "spDefense": 115,
+      "speed": 67
+    },
+    "description": "우연히 마주쳤을 때 다른 곳으로 눈을 돌리지 않으면 위험하다. 손에 든 추로 잠재워 버린다.",
+    "genus": "최면포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/97.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/97.ogg",
+    "evolvesFrom": 96,
+    "evolvesTo": []
+  },
+  {
+    "id": 98,
+    "nameKo": "크랩",
+    "nameEn": "krabby",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      }
+    ],
+    "stats": {
+      "hp": 30,
+      "attack": 105,
+      "defense": 90,
+      "spAttack": 25,
+      "spDefense": 25,
+      "speed": 50
+    },
+    "description": "위험이 닥치면 입에서 뿜어내는 거품으로 전신을 감싸서 몸을 크게 보이려고 한다.",
+    "genus": "게포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/98.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/98.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      99
+    ]
+  },
+  {
+    "id": 99,
+    "nameKo": "킹크랩",
+    "nameEn": "kingler",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      }
+    ],
+    "stats": {
+      "hp": 55,
+      "attack": 130,
+      "defense": 115,
+      "spAttack": 50,
+      "spDefense": 50,
+      "speed": 75
+    },
+    "description": "큰 집게는 뛰어난 파괴력을 지녔지만 너무 무거워서 싸우지 않을 때는 거추장스럽다.",
+    "genus": "집게포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/99.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/99.ogg",
+    "evolvesFrom": 98,
+    "evolvesTo": []
+  },
+  {
+    "id": 100,
+    "nameKo": "찌리리공",
+    "nameEn": "voltorb",
+    "types": [
+      {
+        "nameEn": "electric",
+        "nameKo": "전기"
+      }
+    ],
+    "stats": {
+      "hp": 40,
+      "attack": 30,
+      "defense": 50,
+      "spAttack": 55,
+      "spDefense": 55,
+      "speed": 100
+    },
+    "description": "몬스터볼과 닮은 것은 보호색으로 위장하기 위해서라고 전해지나 의외로 쉽게 자폭한다.",
+    "genus": "볼포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/100.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/100.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      101
+    ]
+  },
+  {
+    "id": 101,
+    "nameKo": "붐볼",
+    "nameEn": "electrode",
+    "types": [
+      {
+        "nameEn": "electric",
+        "nameKo": "전기"
+      }
+    ],
+    "stats": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 70,
+      "spAttack": 80,
+      "spDefense": 80,
+      "speed": 150
+    },
+    "description": "조금이라도 충격을 주면 체내에 있는 전기 에너지가 넘쳐서 폭발해버린다.",
+    "genus": "볼포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/101.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/101.ogg",
+    "evolvesFrom": 100,
+    "evolvesTo": []
+  },
+  {
+    "id": 102,
+    "nameKo": "아라리",
+    "nameEn": "exeggcute",
+    "types": [
+      {
+        "nameEn": "grass",
+        "nameKo": "풀"
+      },
+      {
+        "nameEn": "psychic",
+        "nameKo": "에스퍼"
+      }
+    ],
+    "stats": {
+      "hp": 60,
+      "attack": 40,
+      "defense": 80,
+      "spAttack": 60,
+      "spDefense": 45,
+      "speed": 40
+    },
+    "description": "6마리가 아니면 진정하지 못한다. 1마리라도 없어지면 바로 도망태세가 된다.",
+    "genus": "알포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/102.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/102.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      103
+    ]
+  },
+  {
+    "id": 103,
+    "nameKo": "나시",
+    "nameEn": "exeggutor",
+    "types": [
+      {
+        "nameEn": "grass",
+        "nameKo": "풀"
+      },
+      {
+        "nameEn": "psychic",
+        "nameKo": "에스퍼"
+      }
+    ],
+    "stats": {
+      "hp": 95,
+      "attack": 95,
+      "defense": 85,
+      "spAttack": 125,
+      "spDefense": 75,
+      "speed": 55
+    },
+    "description": "3개의 머리가 똘똘 뭉쳐서 쏘는 사이코 파워는 강력하다. 날씨가 흐리면 움직임이 둔하다.",
+    "genus": "야자열매포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/103.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/103.ogg",
+    "evolvesFrom": 102,
+    "evolvesTo": []
+  },
+  {
+    "id": 104,
+    "nameKo": "탕구리",
+    "nameEn": "cubone",
+    "types": [
+      {
+        "nameEn": "ground",
+        "nameKo": "땅"
+      }
+    ],
+    "stats": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 95,
+      "spAttack": 40,
+      "spDefense": 50,
+      "speed": 35
+    },
+    "description": "죽은 어미의 뼈를 머리에 쓰고 있다. 어미의 꿈을 꾸고 울기도 하지만 눈물을 흘릴 때마다 강해진다.",
+    "genus": "고독포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/104.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/104.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      105
+    ]
+  },
+  {
+    "id": 105,
+    "nameKo": "텅구리",
+    "nameEn": "marowak",
+    "types": [
+      {
+        "nameEn": "ground",
+        "nameKo": "땅"
+      }
+    ],
+    "stats": {
+      "hp": 60,
+      "attack": 80,
+      "defense": 110,
+      "spAttack": 50,
+      "spDefense": 80,
+      "speed": 45
+    },
+    "description": "진화로 인해 쓰고 있던 어미의 뼈는 일체화되었고 성격은 더욱 난폭해졌다.",
+    "genus": "뼈다귀포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/105.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/105.ogg",
+    "evolvesFrom": 104,
+    "evolvesTo": []
+  },
+  {
+    "id": 106,
+    "nameKo": "시라소몬",
+    "nameEn": "hitmonlee",
+    "types": [
+      {
+        "nameEn": "fighting",
+        "nameKo": "격투"
+      }
+    ],
+    "stats": {
+      "hp": 50,
+      "attack": 120,
+      "defense": 53,
+      "spAttack": 35,
+      "spDefense": 110,
+      "speed": 87
+    },
+    "description": "다리를 자유자재로 늘이고 줄인다. 상대가 멀리 떨어져 있어도 다리를 늘여서 차올릴 수 있다.",
+    "genus": "킥포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/106.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/106.ogg",
+    "evolvesFrom": 236,
+    "evolvesTo": []
+  },
+  {
+    "id": 107,
+    "nameKo": "홍수몬",
+    "nameEn": "hitmonchan",
+    "types": [
+      {
+        "nameEn": "fighting",
+        "nameKo": "격투"
+      }
+    ],
+    "stats": {
+      "hp": 50,
+      "attack": 105,
+      "defense": 79,
+      "spAttack": 35,
+      "spDefense": 110,
+      "speed": 76
+    },
+    "description": "공기마저 베어 가르는 펀치. 하지만 3분간 공격하면 잠시 쉬고 싶어하는 것 같다.",
+    "genus": "펀치포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/107.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/107.ogg",
+    "evolvesFrom": 236,
+    "evolvesTo": []
+  },
+  {
+    "id": 108,
+    "nameKo": "내루미",
+    "nameEn": "lickitung",
+    "types": [
+      {
+        "nameEn": "normal",
+        "nameKo": "노말"
+      }
+    ],
+    "stats": {
+      "hp": 90,
+      "attack": 55,
+      "defense": 75,
+      "spAttack": 60,
+      "spDefense": 75,
+      "speed": 30
+    },
+    "description": "벌레포켓몬이 주된 먹이다. 긴 혀로 상대를 핥아 마비시킨 후 통째로 삼킨다.",
+    "genus": "핥기포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/108.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/108.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      463
+    ]
+  },
+  {
+    "id": 109,
+    "nameKo": "또가스",
+    "nameEn": "koffing",
+    "types": [
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 40,
+      "attack": 65,
+      "defense": 95,
+      "spAttack": 60,
+      "spDefense": 45,
+      "speed": 35
+    },
+    "description": "오염된 공기를 좋아한다. 옛날 가라르지방에는 지금보다 많은 또가스가 있었다고 한다.",
+    "genus": "독가스포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/109.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/109.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      110
+    ]
+  },
+  {
+    "id": 110,
+    "nameKo": "또도가스",
+    "nameEn": "weezing",
+    "types": [
+      {
+        "nameEn": "poison",
+        "nameKo": "독"
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 120,
+      "spAttack": 85,
+      "spDefense": 70,
+      "speed": 60
+    },
+    "description": "가라르의 또도가스보다 공기를 흡입하는 힘은 조금 약하지만 내뿜는 독소는 강력하다.",
+    "genus": "독가스포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/110.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/110.ogg",
+    "evolvesFrom": 109,
+    "evolvesTo": []
+  },
+  {
+    "id": 111,
+    "nameKo": "뿔카노",
+    "nameEn": "rhyhorn",
+    "types": [
+      {
+        "nameEn": "ground",
+        "nameKo": "땅"
+      },
+      {
+        "nameEn": "rock",
+        "nameKo": "바위"
+      }
+    ],
+    "stats": {
+      "hp": 80,
+      "attack": 85,
+      "defense": 95,
+      "spAttack": 30,
+      "spDefense": 30,
+      "speed": 25
+    },
+    "description": "한 가지만 기억할 수 있다. 돌진하기 시작하면 이유가 무엇이었든 금방 잊어버린다.",
+    "genus": "뿔포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/111.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/111.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      112
+    ]
+  },
+  {
+    "id": 112,
+    "nameKo": "코뿌리",
+    "nameEn": "rhydon",
+    "types": [
+      {
+        "nameEn": "ground",
+        "nameKo": "땅"
+      },
+      {
+        "nameEn": "rock",
+        "nameKo": "바위"
+      }
+    ],
+    "stats": {
+      "hp": 105,
+      "attack": 130,
+      "defense": 120,
+      "spAttack": 45,
+      "spDefense": 45,
+      "speed": 40
+    },
+    "description": "전신을 갑옷 같은 피부로 보호하고 있다. 2000도의 마그마 속에서도 살 수 있다.",
+    "genus": "드릴포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/112.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/112.ogg",
+    "evolvesFrom": 111,
+    "evolvesTo": [
+      464
+    ]
+  },
+  {
+    "id": 113,
+    "nameKo": "럭키",
+    "nameEn": "chansey",
+    "types": [
+      {
+        "nameEn": "normal",
+        "nameKo": "노말"
+      }
+    ],
+    "stats": {
+      "hp": 250,
+      "attack": 5,
+      "defense": 5,
+      "spAttack": 35,
+      "spDefense": 105,
+      "speed": 50
+    },
+    "description": "원래 움직임이 둔했지만 알을 노리는 자들로부터 지켜내기 위해 도주 속도가 빨라졌다.",
+    "genus": "알포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/113.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/113.ogg",
+    "evolvesFrom": 440,
+    "evolvesTo": [
+      242
+    ]
+  },
+  {
+    "id": 114,
+    "nameKo": "덩쿠리",
+    "nameEn": "tangela",
+    "types": [
+      {
+        "nameEn": "grass",
+        "nameKo": "풀"
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "attack": 55,
+      "defense": 115,
+      "spAttack": 100,
+      "spDefense": 40,
+      "speed": 60
+    },
+    "description": "덩굴은 독특한 향이 난다. 가라르 일부 지역에서는 허브로 사용되고 있다.",
+    "genus": "넝쿨포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/114.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/114.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      465
+    ]
+  },
+  {
+    "id": 115,
+    "nameKo": "캥카",
+    "nameEn": "kangaskhan",
+    "types": [
+      {
+        "nameEn": "normal",
+        "nameKo": "노말"
+      }
+    ],
+    "stats": {
+      "hp": 105,
+      "attack": 95,
+      "defense": 80,
+      "spAttack": 40,
+      "spDefense": 80,
+      "speed": 90
+    },
+    "description": "새끼가 없는 캥카가 조난한 사람의 아이를 길렀다는 기록이 있다.",
+    "genus": "가족포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/115.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/115.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 116,
+    "nameKo": "쏘드라",
+    "nameEn": "horsea",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      }
+    ],
+    "stats": {
+      "hp": 30,
+      "attack": 40,
+      "defense": 70,
+      "spAttack": 70,
+      "spDefense": 25,
+      "speed": 60
+    },
+    "description": "물속에서 춤추듯이 헤엄쳐 소용돌이를 만든다. 동료와 소용돌이의 크기를 겨루며 논다.",
+    "genus": "드래곤포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/116.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/116.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      117
+    ]
+  },
+  {
+    "id": 117,
+    "nameKo": "시드라",
+    "nameEn": "seadra",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      }
+    ],
+    "stats": {
+      "hp": 55,
+      "attack": 65,
+      "defense": 95,
+      "spAttack": 95,
+      "spDefense": 45,
+      "speed": 85
+    },
+    "description": "입은 가늘지만 흡인력은 강하다. 입보다 큰 먹이도 순식간에 빨아들여 먹는다.",
+    "genus": "드래곤포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/117.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/117.ogg",
+    "evolvesFrom": 116,
+    "evolvesTo": [
+      230
+    ]
+  },
+  {
+    "id": 118,
+    "nameKo": "콘치",
+    "nameEn": "goldeen",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      }
+    ],
+    "stats": {
+      "hp": 45,
+      "attack": 67,
+      "defense": 60,
+      "spAttack": 35,
+      "spDefense": 50,
+      "speed": 63
+    },
+    "description": "등지느러미와 가슴지느러미가 근육처럼 발달하여 물속을 5노트의 속도로 헤엄친다.",
+    "genus": "금붕어포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/118.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/118.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      119
+    ]
+  },
+  {
+    "id": 119,
+    "nameKo": "왕콘치",
+    "nameEn": "seaking",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      }
+    ],
+    "stats": {
+      "hp": 80,
+      "attack": 92,
+      "defense": 65,
+      "spAttack": 65,
+      "spDefense": 80,
+      "speed": 68
+    },
+    "description": "뿔로 강바닥의 바위를 파헤쳐 둥지를 만드는 이유는 낳은 알이 떠내려가지 않도록 하기 위함이다.",
+    "genus": "금붕어포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/119.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/119.ogg",
+    "evolvesFrom": 118,
+    "evolvesTo": []
+  },
+  {
+    "id": 120,
+    "nameKo": "별가사리",
+    "nameEn": "staryu",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      }
+    ],
+    "stats": {
+      "hp": 30,
+      "attack": 45,
+      "defense": 55,
+      "spAttack": 70,
+      "spDefense": 55,
+      "speed": 85
+    },
+    "description": "물고기포켓몬에게 물리곤 하지만 몸이 찢겨도 금방 재생되기 때문에 신경 쓰지 않는다.",
+    "genus": "별포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/120.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/120.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      121
+    ]
+  },
+  {
+    "id": 121,
+    "nameKo": "아쿠스타",
+    "nameEn": "starmie",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      },
+      {
+        "nameEn": "psychic",
+        "nameKo": "에스퍼"
+      }
+    ],
+    "stats": {
+      "hp": 60,
+      "attack": 75,
+      "defense": 85,
+      "spAttack": 100,
+      "spDefense": 85,
+      "speed": 115
+    },
+    "description": "몸을 고속으로 회전시켜 바다를 헤엄치며 작은 플랑크톤을 흡수한다.",
+    "genus": "수수께끼포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/121.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/121.ogg",
+    "evolvesFrom": 120,
+    "evolvesTo": []
+  },
+  {
+    "id": 122,
+    "nameKo": "마임맨",
+    "nameEn": "mr-mime",
+    "types": [
+      {
+        "nameEn": "psychic",
+        "nameKo": "에스퍼"
+      },
+      {
+        "nameEn": "fairy",
+        "nameKo": "페어리"
+      }
+    ],
+    "stats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 65,
+      "spAttack": 100,
+      "spDefense": 120,
+      "speed": 90
+    },
+    "description": "팬터마임이 특기다. 손가락에서 내보내는 파동으로 벽을 만들어 갖은 공격으로부터 몸을 지킨다.",
+    "genus": "배리어포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/122.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/122.ogg",
+    "evolvesFrom": 439,
+    "evolvesTo": [
+      866
+    ]
+  },
+  {
+    "id": 123,
+    "nameKo": "스라크",
+    "nameEn": "scyther",
+    "types": [
+      {
+        "nameEn": "bug",
+        "nameKo": "벌레"
+      },
+      {
+        "nameEn": "flying",
+        "nameKo": "비행"
+      }
+    ],
+    "stats": {
+      "hp": 70,
+      "attack": 110,
+      "defense": 80,
+      "spAttack": 55,
+      "spDefense": 80,
+      "speed": 105
+    },
+    "description": "숲속에서 많은 나무가 베인 채 쓰러져 있는 장소를 발견했다면 그곳은 스라크의 영역이다.",
+    "genus": "버마재비포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/123.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/123.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      212,
+      900
+    ]
+  },
+  {
+    "id": 124,
+    "nameKo": "루주라",
+    "nameEn": "jynx",
+    "types": [
+      {
+        "nameEn": "ice",
+        "nameKo": "얼음"
+      },
+      {
+        "nameEn": "psychic",
+        "nameKo": "에스퍼"
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "attack": 50,
+      "defense": 35,
+      "spAttack": 115,
+      "spDefense": 95,
+      "speed": 95
+    },
+    "description": "가라르에는 아름답고 섬세한 울음소리를 가진 루주라가 많아서 팬도 있을 정도다.",
+    "genus": "인간형태포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/124.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/124.ogg",
+    "evolvesFrom": 238,
+    "evolvesTo": []
+  },
+  {
+    "id": 125,
+    "nameKo": "에레브",
+    "nameEn": "electabuzz",
+    "types": [
+      {
+        "nameEn": "electric",
+        "nameKo": "전기"
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "attack": 83,
+      "defense": 57,
+      "spAttack": 95,
+      "spDefense": 85,
+      "speed": 105
+    },
+    "description": "폭풍이 치면 높은 나무 주위에 모여 번개가 떨어지기를 가만히 기다린다.",
+    "genus": "전기포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/125.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/125.ogg",
+    "evolvesFrom": 239,
+    "evolvesTo": [
+      466
+    ]
+  },
+  {
+    "id": 126,
+    "nameKo": "마그마",
+    "nameEn": "magmar",
+    "types": [
+      {
+        "nameEn": "fire",
+        "nameKo": "불꽃"
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "attack": 95,
+      "defense": 57,
+      "spAttack": 100,
+      "spDefense": 85,
+      "speed": 93
+    },
+    "description": "온몸이 늘 불타고 있다. 화재를 일으키는 원인 중 하나로 두려움의 대상이 되고 있다.",
+    "genus": "불뿜기포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/126.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/126.ogg",
+    "evolvesFrom": 240,
+    "evolvesTo": [
+      467
+    ]
+  },
+  {
+    "id": 127,
+    "nameKo": "쁘사이저",
+    "nameEn": "pinsir",
+    "types": [
+      {
+        "nameEn": "bug",
+        "nameKo": "벌레"
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "attack": 125,
+      "defense": 100,
+      "spAttack": 55,
+      "spDefense": 70,
+      "speed": 85
+    },
+    "description": "뿔로 먹이를 찔러 넣어 그대로 두 동강으로 만들거나 강제로 던져버린다.",
+    "genus": "뿔집게포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/127.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/127.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 128,
+    "nameKo": "켄타로스",
+    "nameEn": "tauros",
+    "types": [
+      {
+        "nameEn": "normal",
+        "nameKo": "노말"
+      }
+    ],
+    "stats": {
+      "hp": 75,
+      "attack": 100,
+      "defense": 95,
+      "spAttack": 40,
+      "spDefense": 70,
+      "speed": 110
+    },
+    "description": "가라르에 서식하는 켄타로스는 기질이 거칠어서 사람이 등에 올라타는 것을 허용하지 않는다.",
+    "genus": "성난소포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/128.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/128.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 129,
+    "nameKo": "잉어킹",
+    "nameEn": "magikarp",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      }
+    ],
+    "stats": {
+      "hp": 20,
+      "attack": 10,
+      "defense": 55,
+      "spAttack": 15,
+      "spDefense": 20,
+      "speed": 80
+    },
+    "description": "유속이 빠른 곳에서는 그저 떠내려갈 뿐인 약하고 한심한 포켓몬이다.",
+    "genus": "물고기포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/129.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/129.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      130
+    ]
+  },
+  {
+    "id": 130,
+    "nameKo": "갸라도스",
+    "nameEn": "gyarados",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      },
+      {
+        "nameEn": "flying",
+        "nameKo": "비행"
+      }
+    ],
+    "stats": {
+      "hp": 95,
+      "attack": 125,
+      "defense": 79,
+      "spAttack": 60,
+      "spDefense": 100,
+      "speed": 81
+    },
+    "description": "한번 난동부리기 시작한 갸라도스는 태풍이 사납게 휘몰아쳐도 모든 것을 다 태워버린다.",
+    "genus": "흉악포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/130.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/130.ogg",
+    "evolvesFrom": 129,
+    "evolvesTo": []
+  },
+  {
+    "id": 131,
+    "nameKo": "라프라스",
+    "nameEn": "lapras",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      },
+      {
+        "nameEn": "ice",
+        "nameKo": "얼음"
+      }
+    ],
+    "stats": {
+      "hp": 130,
+      "attack": 85,
+      "defense": 80,
+      "spAttack": 85,
+      "spDefense": 95,
+      "speed": 60
+    },
+    "description": "추위에 강해서 얼음 바다에서도 끄떡없다. 피부는 매끈매끈하고 조금 차갑다.",
+    "genus": "탈것포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/131.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/131.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 132,
+    "nameKo": "메타몽",
+    "nameEn": "ditto",
+    "types": [
+      {
+        "nameEn": "normal",
+        "nameKo": "노말"
+      }
+    ],
+    "stats": {
+      "hp": 48,
+      "attack": 48,
+      "defense": 48,
+      "spAttack": 48,
+      "spDefense": 48,
+      "speed": 48
+    },
+    "description": "메타몽끼리 만나게 되면 상대와 똑같은 모습이 되기 위해 평소보다 격렬하게 움직인다.",
+    "genus": "변신포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/132.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/132.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 133,
+    "nameKo": "이브이",
+    "nameEn": "eevee",
+    "types": [
+      {
+        "nameEn": "normal",
+        "nameKo": "노말"
+      }
+    ],
+    "stats": {
+      "hp": 55,
+      "attack": 55,
+      "defense": 50,
+      "spAttack": 45,
+      "spDefense": 65,
+      "speed": 55
+    },
+    "description": "불안정한 유전자 덕분에 여러 가지 진화의 가능성을 가지고 있는 특수한 포켓몬.",
+    "genus": "진화포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/133.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      134,
+      135,
+      136,
+      196,
+      197,
+      470,
+      471,
+      700
+    ]
+  },
+  {
+    "id": 134,
+    "nameKo": "샤미드",
+    "nameEn": "vaporeon",
+    "types": [
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      }
+    ],
+    "stats": {
+      "hp": 130,
+      "attack": 65,
+      "defense": 60,
+      "spAttack": 110,
+      "spDefense": 95,
+      "speed": 65
+    },
+    "description": "몸의 세포 구조가 물 분자와 닮았다. 물에 녹으면 보이지 않는다.",
+    "genus": "거품뿜기포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/134.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/134.ogg",
+    "evolvesFrom": 133,
+    "evolvesTo": []
+  },
+  {
+    "id": 135,
+    "nameKo": "쥬피썬더",
+    "nameEn": "jolteon",
+    "types": [
+      {
+        "nameEn": "electric",
+        "nameKo": "전기"
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "attack": 65,
+      "defense": 60,
+      "spAttack": 110,
+      "spDefense": 95,
+      "speed": 130
+    },
+    "description": "공기 중의 마이너스 이온을 빨아들여 약 10000볼트의 전기를 내뱉을 수 있다.",
+    "genus": "번개포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/135.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/135.ogg",
+    "evolvesFrom": 133,
+    "evolvesTo": []
+  },
+  {
+    "id": 136,
+    "nameKo": "부스터",
+    "nameEn": "flareon",
+    "types": [
+      {
+        "nameEn": "fire",
+        "nameKo": "불꽃"
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "attack": 130,
+      "defense": 60,
+      "spAttack": 95,
+      "spDefense": 110,
+      "speed": 65
+    },
+    "description": "들이마신 공기 중 일부는 체내의 불꽃 주머니로 보내져 1700도의 불꽃이 된다.",
+    "genus": "불꽃포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/136.ogg",
+    "evolvesFrom": 133,
+    "evolvesTo": []
+  },
+  {
+    "id": 137,
+    "nameKo": "폴리곤",
+    "nameEn": "porygon",
+    "types": [
+      {
+        "nameEn": "normal",
+        "nameKo": "노말"
+      }
+    ],
+    "stats": {
+      "hp": 65,
+      "attack": 60,
+      "defense": 70,
+      "spAttack": 85,
+      "spDefense": 75,
+      "speed": 40
+    },
+    "description": "근래에는 컴퓨터 공간에서 대활약한다. 수상한 데이터가 없는지 체크하며 돌아다닌다.",
+    "genus": "가상포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/137.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/137.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      233
+    ]
+  },
+  {
+    "id": 138,
+    "nameKo": "암나이트",
+    "nameEn": "omanyte",
+    "types": [
+      {
+        "nameEn": "rock",
+        "nameKo": "바위"
+      },
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      }
+    ],
+    "stats": {
+      "hp": 35,
+      "attack": 40,
+      "defense": 100,
+      "spAttack": 90,
+      "spDefense": 55,
+      "speed": 35
+    },
+    "description": "멸종한 고대의 포켓몬이다. 10개의 다리로 물을 가르며 떠다니듯 헤엄친다.",
+    "genus": "소용돌이포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/138.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/138.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      139
+    ]
+  },
+  {
+    "id": 139,
+    "nameKo": "암스타",
+    "nameEn": "omastar",
+    "types": [
+      {
+        "nameEn": "rock",
+        "nameKo": "바위"
+      },
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      }
+    ],
+    "stats": {
+      "hp": 70,
+      "attack": 60,
+      "defense": 125,
+      "spAttack": 115,
+      "spDefense": 70,
+      "speed": 55
+    },
+    "description": "날카로운 이빨은 바위도 부수지만 촉수가 닿는 범위 안의 먹이만 공격할 수 있다.",
+    "genus": "소용돌이포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/139.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/139.ogg",
+    "evolvesFrom": 138,
+    "evolvesTo": []
+  },
+  {
+    "id": 140,
+    "nameKo": "투구",
+    "nameEn": "kabuto",
+    "types": [
+      {
+        "nameEn": "rock",
+        "nameKo": "바위"
+      },
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      }
+    ],
+    "stats": {
+      "hp": 30,
+      "attack": 80,
+      "defense": 90,
+      "spAttack": 55,
+      "spDefense": 45,
+      "speed": 55
+    },
+    "description": "멸종되었다는 이야기가 있지만 일부 지역에서는 제법 많이 목격되는 듯하다.",
+    "genus": "껍질포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/140.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/140.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      141
+    ]
+  },
+  {
+    "id": 141,
+    "nameKo": "투구푸스",
+    "nameEn": "kabutops",
+    "types": [
+      {
+        "nameEn": "rock",
+        "nameKo": "바위"
+      },
+      {
+        "nameEn": "water",
+        "nameKo": "물"
+      }
+    ],
+    "stats": {
+      "hp": 60,
+      "attack": 115,
+      "defense": 105,
+      "spAttack": 65,
+      "spDefense": 70,
+      "speed": 80
+    },
+    "description": "멸종한 이유는 불명확하다. 따듯한 바다에 살고 있던 난폭한 고대의 포켓몬이다.",
+    "genus": "껍질포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/141.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/141.ogg",
+    "evolvesFrom": 140,
+    "evolvesTo": []
+  },
+  {
+    "id": 142,
+    "nameKo": "프테라",
+    "nameEn": "aerodactyl",
+    "types": [
+      {
+        "nameEn": "rock",
+        "nameKo": "바위"
+      },
+      {
+        "nameEn": "flying",
+        "nameKo": "비행"
+      }
+    ],
+    "stats": {
+      "hp": 80,
+      "attack": 105,
+      "defense": 65,
+      "spAttack": 60,
+      "spDefense": 75,
+      "speed": 130
+    },
+    "description": "톱 같은 이빨은 강철포켓몬의 피부도 갈기갈기 베어 가른다.",
+    "genus": "화석포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/142.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/142.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 143,
+    "nameKo": "잠만보",
+    "nameEn": "snorlax",
+    "types": [
+      {
+        "nameEn": "normal",
+        "nameKo": "노말"
+      }
+    ],
+    "stats": {
+      "hp": 160,
+      "attack": 110,
+      "defense": 65,
+      "spAttack": 65,
+      "spDefense": 110,
+      "speed": 30
+    },
+    "description": "위장이 튼튼해서 곰팡이가 피거나 썩은 것을 먹어도 배탈이 나지 않는다.",
+    "genus": "졸음포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/143.ogg",
+    "evolvesFrom": 446,
+    "evolvesTo": []
+  },
+  {
+    "id": 144,
+    "nameKo": "프리져",
+    "nameEn": "articuno",
+    "types": [
+      {
+        "nameEn": "ice",
+        "nameKo": "얼음"
+      },
+      {
+        "nameEn": "flying",
+        "nameKo": "비행"
+      }
+    ],
+    "stats": {
+      "hp": 90,
+      "attack": 85,
+      "defense": 100,
+      "spAttack": 95,
+      "spDefense": 125,
+      "speed": 85
+    },
+    "description": "얼음을 자유자재로 조종하는 힘을 가졌다. 영구 동토의 설산에 살고 있다고 한다.",
+    "genus": "냉동포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/144.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/144.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 145,
+    "nameKo": "썬더",
+    "nameEn": "zapdos",
+    "types": [
+      {
+        "nameEn": "electric",
+        "nameKo": "전기"
+      },
+      {
+        "nameEn": "flying",
+        "nameKo": "비행"
+      }
+    ],
+    "stats": {
+      "hp": 90,
+      "attack": 90,
+      "defense": 85,
+      "spAttack": 125,
+      "spDefense": 90,
+      "speed": 100
+    },
+    "description": "날개를 비비대면 바로 천둥이 친다고 전해지는 전설의 새포켓몬이다.",
+    "genus": "전기포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/145.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/145.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 146,
+    "nameKo": "파이어",
+    "nameEn": "moltres",
+    "types": [
+      {
+        "nameEn": "fire",
+        "nameKo": "불꽃"
+      },
+      {
+        "nameEn": "flying",
+        "nameKo": "비행"
+      }
+    ],
+    "stats": {
+      "hp": 90,
+      "attack": 100,
+      "defense": 90,
+      "spAttack": 125,
+      "spDefense": 85,
+      "speed": 90
+    },
+    "description": "아름답게 타오르는 날개로 산길을 비춰 조난자를 도왔다고 전해져 오고 있다.",
+    "genus": "화염포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/146.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/146.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 147,
+    "nameKo": "미뇽",
+    "nameEn": "dratini",
+    "types": [
+      {
+        "nameEn": "dragon",
+        "nameKo": "드래곤"
+      }
+    ],
+    "stats": {
+      "hp": 41,
+      "attack": 64,
+      "defense": 45,
+      "spAttack": 50,
+      "spDefense": 50,
+      "speed": 50
+    },
+    "description": "오랫동안 환상이라고 불렸다. 이마에 있는 작은 돌기는 성장하고 있는 뿔이다.",
+    "genus": "드래곤포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/147.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/147.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": [
+      148
+    ]
+  },
+  {
+    "id": 148,
+    "nameKo": "신뇽",
+    "nameEn": "dragonair",
+    "types": [
+      {
+        "nameEn": "dragon",
+        "nameKo": "드래곤"
+      }
+    ],
+    "stats": {
+      "hp": 61,
+      "attack": 84,
+      "defense": 65,
+      "spAttack": 70,
+      "spDefense": 70,
+      "speed": 70
+    },
+    "description": "꼬리의 구슬에 힘을 모아 날씨를 조종한다. 오라에 둘러싸인 모습은 신비롭다.",
+    "genus": "드래곤포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/148.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/148.ogg",
+    "evolvesFrom": 147,
+    "evolvesTo": [
+      149
+    ]
+  },
+  {
+    "id": 149,
+    "nameKo": "망나뇽",
+    "nameEn": "dragonite",
+    "types": [
+      {
+        "nameEn": "dragon",
+        "nameKo": "드래곤"
+      },
+      {
+        "nameEn": "flying",
+        "nameKo": "비행"
+      }
+    ],
+    "stats": {
+      "hp": 91,
+      "attack": 134,
+      "defense": 95,
+      "spAttack": 100,
+      "spDefense": 100,
+      "speed": 80
+    },
+    "description": "바다의 화신이라고 불린다. 망나뇽 형태의 조각상을 뱃머리에 두는 배도 많다.",
+    "genus": "드래곤포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/149.ogg",
+    "evolvesFrom": 148,
+    "evolvesTo": []
+  },
+  {
+    "id": 150,
+    "nameKo": "뮤츠",
+    "nameEn": "mewtwo",
+    "types": [
+      {
+        "nameEn": "psychic",
+        "nameKo": "에스퍼"
+      }
+    ],
+    "stats": {
+      "hp": 106,
+      "attack": 110,
+      "defense": 90,
+      "spAttack": 154,
+      "spDefense": 90,
+      "speed": 130
+    },
+    "description": "뮤의 유전자와 거의 같다. 하지만 크기도 성격도 무서울 정도로 다르다.",
+    "genus": "유전포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/150.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": []
+  },
+  {
+    "id": 151,
+    "nameKo": "뮤",
+    "nameEn": "mew",
+    "types": [
+      {
+        "nameEn": "psychic",
+        "nameKo": "에스퍼"
+      }
+    ],
+    "stats": {
+      "hp": 100,
+      "attack": 100,
+      "defense": 100,
+      "spAttack": 100,
+      "spDefense": 100,
+      "speed": 100
+    },
+    "description": "현미경으로 관찰하면 매우 짧고 가는 털이 촘촘하게 나 있다.",
+    "genus": "신종포켓몬",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/151.png",
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/151.ogg",
+    "evolvesFrom": null,
+    "evolvesTo": []
+  }
+]

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>네온 포켓몬 도감 (Neo Pokedex)</title>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <div class="logo-container">
+        <svg class="logo-icon" viewBox="0 0 100 100" width="48" height="48">
+          <circle cx="50" cy="50" r="45" fill="none" stroke="#7c3aed" stroke-width="6"/>
+          <line x1="5" y1="50" x2="95" y2="50" stroke="#7c3aed" stroke-width="6"/>
+          <circle cx="50" cy="50" r="18" fill="#08090c" stroke="#7c3aed" stroke-width="6"/>
+          <circle cx="50" cy="50" r="8" fill="#7c3aed"/>
+        </svg>
+        <h1>NEO POKEDEX</h1>
+      </div>
+      <p>1세대 관동 지방의 151마리 포켓몬을 세련된 다크 모드로 탐색해 보세요. 나만의 드림팀을 구성하고 상세 능력치와 진화 트리도 확인할 수 있습니다.</p>
+    </header>
+
+    <!-- Dream Team Section -->
+    <section class="dream-team-section">
+      <div class="dream-team-header">
+        <i class="fa-solid fa-heart-pulse" style="color: #ef4444; font-size: 1.2rem;"></i>
+        <h2>나만의 드림팀 (Dream Team 6)</h2>
+      </div>
+      <div class="dream-team-slots" id="dreamTeamSlots">
+        <!-- 6 Slots will be rendered here by JS -->
+        <div class="team-slot" data-index="0">
+          <span class="empty-icon"><i class="fa-solid fa-plus"></i></span>
+        </div>
+        <div class="team-slot" data-index="1">
+          <span class="empty-icon"><i class="fa-solid fa-plus"></i></span>
+        </div>
+        <div class="team-slot" data-index="2">
+          <span class="empty-icon"><i class="fa-solid fa-plus"></i></span>
+        </div>
+        <div class="team-slot" data-index="3">
+          <span class="empty-icon"><i class="fa-solid fa-plus"></i></span>
+        </div>
+        <div class="team-slot" data-index="4">
+          <span class="empty-icon"><i class="fa-solid fa-plus"></i></span>
+        </div>
+        <div class="team-slot" data-index="5">
+          <span class="empty-icon"><i class="fa-solid fa-plus"></i></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Controls & Filters Section -->
+    <section class="controls-section">
+      <!-- Search Bar -->
+      <div class="search-bar-container">
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        <input type="text" id="searchInput" class="search-input" placeholder="포켓몬 이름 또는 도감 번호를 입력하세요...">
+      </div>
+
+      <!-- Type Filter Grid -->
+      <div class="filter-title">속성(Type) 필터</div>
+      <div class="type-filters" id="typeFilters">
+        <button class="type-btn active" data-type="all" style="--type-color: var(--accent-color); --type-glow: var(--accent-glow);">전체</button>
+        <button class="type-btn" data-type="grass" style="--type-color: var(--type-grass); --type-glow: rgba(82, 196, 26, 0.4);">풀</button>
+        <button class="type-btn" data-type="fire" style="--type-color: var(--type-fire); --type-glow: rgba(255, 95, 64, 0.4);">불꽃</button>
+        <button class="type-btn" data-type="water" style="--type-color: var(--type-water); --type-glow: rgba(64, 169, 255, 0.4);">물</button>
+        <button class="type-btn" data-type="electric" style="--type-color: var(--type-electric); --type-glow: rgba(255, 236, 61, 0.4);">전기</button>
+        <button class="type-btn" data-type="normal" style="--type-color: var(--type-normal); --type-glow: rgba(168, 168, 120, 0.4);">노말</button>
+        <button class="type-btn" data-type="ice" style="--type-color: var(--type-ice); --type-glow: rgba(165, 243, 252, 0.4);">얼음</button>
+        <button class="type-btn" data-type="fighting" style="--type-color: var(--type-fighting); --type-glow: rgba(255, 77, 79, 0.4);">격투</button>
+        <button class="type-btn" data-type="poison" style="--type-color: var(--type-poison); --type-glow: rgba(179, 127, 235, 0.4);">독</button>
+        <button class="type-btn" data-type="ground" style="--type-color: var(--type-ground); --type-glow: rgba(224, 192, 104, 0.4);">땅</button>
+        <button class="type-btn" data-type="flying" style="--type-color: var(--type-flying); --type-glow: rgba(168, 144, 240, 0.4);">비행</button>
+        <button class="type-btn" data-type="psychic" style="--type-color: var(--type-psychic); --type-glow: rgba(255, 133, 192, 0.4);">에스퍼</button>
+        <button class="type-btn" data-type="bug" style="--type-color: var(--type-bug); --type-glow: rgba(168, 184, 32, 0.4);">벌레</button>
+        <button class="type-btn" data-type="rock" style="--type-color: var(--type-rock); --type-glow: rgba(184, 160, 56, 0.4);">바위</button>
+        <button class="type-btn" data-type="ghost" style="--type-color: var(--type-ghost); --type-glow: rgba(112, 88, 152, 0.4);">고스트</button>
+        <button class="type-btn" data-type="dragon" style="--type-color: var(--type-dragon); --type-glow: rgba(112, 56, 248, 0.4);">드래곤</button>
+        <button class="type-btn" data-type="steel" style="--type-color: var(--type-steel); --type-glow: rgba(184, 184, 208, 0.4);">강철</button>
+        <button class="type-btn" data-type="fairy" style="--type-color: var(--type-fairy); --type-glow: rgba(255, 156, 110, 0.4);">페어리</button>
+      </div>
+
+      <!-- Mode Selection (All / Favorites Only) -->
+      <div class="party-toggle-bar">
+        <button class="mode-btn active" id="modeAllBtn">
+          <i class="fa-solid fa-list-ul"></i> 전체 보기
+        </button>
+        <button class="mode-btn" id="modeFavsBtn">
+          <i class="fa-solid fa-star" style="color: #f1c40f;"></i> 즐겨찾기만 보기
+        </button>
+      </div>
+    </section>
+
+    <!-- Pokemon List Grid -->
+    <main>
+      <div class="pokemon-grid" id="pokemonGrid">
+        <!-- Pokemon cards loaded dynamically -->
+      </div>
+    </main>
+  </div>
+
+  <!-- Detail Modal Overlay -->
+  <div class="modal-overlay" id="detailModalOverlay">
+    <div class="modal-content" id="modalContent">
+      <button class="modal-close-btn" id="modalCloseBtn">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      
+      <!-- Modal Main Hero Section -->
+      <div class="modal-hero" id="modalHero">
+        <!-- Visual & Sound -->
+        <div class="modal-visual">
+          <img id="modalImg" src="" alt="pokemon name">
+          <div style="display: flex; gap: 0.5rem; width: 100%; justify-content: center; flex-wrap: wrap;">
+            <button class="modal-sound-btn" id="modalSoundBtn">
+              <i class="fa-solid fa-volume-high"></i> 울음소리
+            </button>
+            <button class="modal-sound-btn" id="modalTeamBtn">
+              <i class="fa-solid fa-plus"></i> 드림팀 추가
+            </button>
+          </div>
+        </div>
+        
+        <!-- Info & Stats -->
+        <div class="modal-info">
+          <div class="modal-meta-top">
+            <span class="modal-id" id="modalId">#001</span>
+            <div class="modal-genus-badge" id="modalGenus">씨앗포켓몬</div>
+          </div>
+          
+          <div class="modal-name-row">
+            <div>
+              <span class="modal-name-ko" id="modalNameKo">이상해씨</span>
+              <span class="modal-name-en" id="modalNameEn">Bulbasaur</span>
+            </div>
+            <button class="modal-favorite-btn" id="modalFavBtn">
+              <i class="fa-solid fa-star"></i>
+            </button>
+          </div>
+          
+          <div class="pokemon-types" id="modalTypes" style="margin-bottom: 1rem;">
+            <!-- Type badges -->
+          </div>
+          
+          <div class="modal-description" id="modalDesc">
+            태어날 때부터 등에 식물의 씨앗이 있어 조금씩 자란다.
+          </div>
+          
+          <!-- Detailed Stats -->
+          <div class="modal-stats" id="modalStats">
+            <!-- Stat Rows will be rendered dynamically -->
+          </div>
+        </div>
+      </div>
+      
+      <!-- Evolution Chain Section -->
+      <div class="modal-evolution">
+        <h3>진화 단계</h3>
+        <div class="evolution-chain-container" id="evolutionChain">
+          <!-- Evolution chain nodes -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom script logic -->
+  <script src="app.js"></script>
+</body>
+</html>
